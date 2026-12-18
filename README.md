@@ -4,6 +4,13 @@ Tài liệu này mô tả tổng quan **sơ đồ phân cấp các thư mục co
 
 ---
 
+## Thông tin nhóm thực hiện
+
+- **Nhóm:** Nhóm 7
+- **Thành viên:** Trần Trung Kiên, Nguyên Nhật Minh, Cao Thanh Bình
+- **Mentor:** Nguyễn Việt Hưng
+- **Khóa:** EDABK Digital Design 2026
+
 ## 1. Sơ Đồ Tổng Quan Các Thư Mục
 
 ```mermaid
