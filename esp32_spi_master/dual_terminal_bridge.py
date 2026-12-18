@@ -72,7 +72,7 @@ def print_help():
         "  irqmode on | off  - Bat/tat che do ESP32 chi doc RX khi co ngat phan cung IRQ\n"
         "  irqclr            - Xoa bo dem irq_cnt ve 0\n"
         "  rst               - Soft reset FPGA & dat lai 115200 8N1\n"
-        "  baud <rate>       - Doi baud dong bo (9600|19200|38400|57600|115200|230400|460800|921600)\n"
+        "  baud <rate>       - Doi baud dong bo (9600|19200|38400|57600|115200|230400|460800|921600|1562500)\n"
         "  help              - Hien huong dan\n"
         "  quit              - Thoat bridge (hoac nhan Ctrl+C)\n"
     )
@@ -217,6 +217,7 @@ def main():
         "230400": "6",
         "460800": "7",
         "921600": "8",
+        "1562500": "9",
     }
 
     baud_hex_map = {
@@ -228,6 +229,7 @@ def main():
         "230400": "0xD006",
         "460800": "0x6003",
         "921600": "0xB001",
+        "1562500": "0x0001",
     }
 
     try:
@@ -301,7 +303,7 @@ def main():
                         ser.write(bytes([TAG_CMD, ord(rate_map[r])]))
                         notify_terminals_baud(m_spi, m_uart, r, baud_hex_map[r])
                     else:
-                        print("[ERR] Ho tro: 9600, 19200, 38400, 57600, 115200, 230400, 460800, 921600")
+                        print("[ERR] Ho tro: 9600, 19200, 38400, 57600, 115200, 230400, 460800, 921600, 1562500")
                 elif cmd == "help":
                     print_help()
                 elif cmd in ("quit", "exit"):

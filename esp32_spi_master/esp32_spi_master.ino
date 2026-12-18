@@ -288,7 +288,8 @@ void handle_ctrl_cmd(uint8_t cmd) {
       case '5': rate = 115200; breg = 0x900D; break;
       case '6': rate = 230400; breg = 0xD006; break;
       case '7': rate = 460800; breg = 0x6003; break;
-      case '8': rate = 921600; breg = 0xB001; break;
+      case '8': rate = 921600;  breg = 0xB001; break;
+      case '9': rate = 1562500; breg = 0x0001; break;
       default:
         send_msg("[ERR] Ma lenh khong hop le.");
         return;
