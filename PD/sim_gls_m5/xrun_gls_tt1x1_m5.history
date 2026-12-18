@@ -1,0 +1,2 @@
+#e1(18Dec2026:14:11:21): source ./xcelium.d/env.d/env.history.18Dec2026_14_11_21
+s1(18Dec2026:14:11:21):  xrun -64bit -sv -clean -timescale 1ns/1ps -access +rwc -define FUNCTIONAL -define UNIT_DELAY=#0 -nospecify -notimingchecks -top tb_spi2apb_uart -top vcd_dump -l xrun_gls_tt1x1_m5.log /PDK/sky130_fd_sc_hd/verilog/primitives.v /PDK/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v ../pnr_tt1x1_m5/outputs/top_spi2apb_uart_layout.v ../../tb/tb_spi2apb_uart.v vcd_dump_tt1x1_m5.sv 

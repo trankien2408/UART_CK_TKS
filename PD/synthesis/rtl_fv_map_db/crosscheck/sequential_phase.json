@@ -1,0 +1,1414 @@
+{
+ "filetype": "conformal-table",
+ "data": [
+  {
+   "Object": "/rst_sync_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/rst_sync_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_baud_div_int_reg[11]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/baud_div_int_reg[11]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_cfg_parity_en_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/cfg_parity_en_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_cfg_parity_type_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/cfg_parity_type_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_cfg_rx_dis_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/cfg_rx_dis_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_cfg_tx_dis_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/cfg_tx_dis_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_irq_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/irq_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_tx_data_reg[3]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/tx_data_reg[3]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_tx_data_reg[4]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/tx_data_reg[4]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_tx_data_reg[5]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/tx_data_reg[5]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_tx_data_reg[6]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/tx_data_reg[6]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_tx_data_reg[7]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/tx_data_reg[7]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_tick_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/tick_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_rst_hold_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/rst_hold_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_rx_data_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/rx_data_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_rx_data_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/rx_data_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_rx_data_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/rx_data_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_rx_data_reg[3]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/rx_data_reg[3]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_rx_data_reg[4]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/rx_data_reg[4]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_rx_data_reg[5]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/rx_data_reg[5]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_rx_data_reg[6]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/rx_data_reg[6]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_rx_data_reg[7]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/rx_data_reg[7]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_rx_meta_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/rx_meta_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_rx_sync_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/rx_sync_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_tx_cts_meta_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_tx/cts_meta_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_tx_cts_sync_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_tx/cts_sync_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_cmd_reg_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/cmd_reg_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_cmd_reg_reg[4]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/cmd_reg_reg[4]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_cmd_reg_reg[5]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/cmd_reg_reg[5]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_cmd_reg_reg[6]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/cmd_reg_reg[6]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_cs_n_sync_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/cs_n_sync_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_cs_n_sync_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/cs_n_sync_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_data_shift_reg[12]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/data_shift_reg[12]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_data_shift_reg[13]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/data_shift_reg[13]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_data_shift_reg[14]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/data_shift_reg[14]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_data_shift_reg[15]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/data_shift_reg[15]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_mosi_sync_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/mosi_sync_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_mosi_sync_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/mosi_sync_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_psel_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/psel_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_sclk_sync_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/sclk_sync_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_sclk_sync_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/sclk_sync_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_sclk_sync_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/sclk_sync_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/rst_sync_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/rst_sync_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_baud_div_int_reg[3]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/baud_div_int_reg[3]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_baud_div_int_reg[4]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/baud_div_int_reg[4]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_baud_div_int_reg[5]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/baud_div_int_reg[5]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_baud_div_int_reg[6]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/baud_div_int_reg[6]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_baud_div_int_reg[7]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/baud_div_int_reg[7]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_baud_div_int_reg[8]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/baud_div_int_reg[8]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_baud_div_int_reg[9]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/baud_div_int_reg[9]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_baud_div_int_reg[10]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/baud_div_int_reg[10]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_cmd_reg_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/cmd_reg_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_cmd_reg_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/cmd_reg_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_cmd_reg_reg[3]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/cmd_reg_reg[3]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_cmd_reg_reg[7]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/cmd_reg_reg[7]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_baud_div_frac_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/baud_div_frac_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_baud_div_frac_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/baud_div_frac_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_baud_div_frac_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/baud_div_frac_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_baud_div_frac_reg[3]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/baud_div_frac_reg[3]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_baud_div_int_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/baud_div_int_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_baud_div_int_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/baud_div_int_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_baud_div_int_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/baud_div_int_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_cfg_stop_bits_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/cfg_stop_bits_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_ier_err_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/ier_err_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_ier_rx_done_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/ier_rx_done_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_ier_tx_done_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/ier_tx_done_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_soft_rst_cnt_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/soft_rst_cnt_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_soft_rst_cnt_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/soft_rst_cnt_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_tx_data_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/tx_data_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_tx_data_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/tx_data_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_acc_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/acc_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_acc_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/acc_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_acc_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/acc_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_acc_reg[3]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/acc_reg[3]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_acc_reg[4]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/acc_reg[4]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_cnt_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/cnt_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_cnt_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/cnt_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_cnt_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/cnt_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_cnt_reg[3]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/cnt_reg[3]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_cnt_reg[4]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/cnt_reg[4]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_cnt_reg[5]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/cnt_reg[5]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_cnt_reg[6]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/cnt_reg[6]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_cnt_reg[7]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/cnt_reg[7]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_cnt_reg[8]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/cnt_reg[8]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_cnt_reg[9]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/cnt_reg[9]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_cnt_reg[10]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/cnt_reg[10]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_cnt_reg[11]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/cnt_reg[11]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_baud_cnt_reg[12]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_baud/cnt_reg[12]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_bit_idx_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/bit_idx_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_frame_err_detected_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/frame_err_detected_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_frame_err_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/frame_err_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_overrun_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/overrun_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_par_calc_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/par_calc_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_par_err_detected_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/par_err_detected_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_parity_err_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/parity_err_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_rx_busy_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/rx_busy_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_rx_done_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/rx_done_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_rx_idle_seen_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/rx_idle_seen_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_shreg_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/shreg_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_shreg_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/shreg_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_shreg_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/shreg_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_shreg_reg[3]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/shreg_reg[3]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_shreg_reg[4]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/shreg_reg[4]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_shreg_reg[5]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/shreg_reg[5]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_shreg_reg[6]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/shreg_reg[6]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_shreg_reg[7]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/shreg_reg[7]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_state_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/state_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_tick_cnt_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/tick_cnt_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_tick_cnt_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/tick_cnt_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_tick_cnt_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/tick_cnt_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_tx_par_bit_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_tx/par_bit_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_tx_state_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_tx/state_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_tx_tick_cnt_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_tx/tick_cnt_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_tx_tick_cnt_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_tx/tick_cnt_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_tx_tick_cnt_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_tx/tick_cnt_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_tx_tick_cnt_reg[3]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_tx/tick_cnt_reg[3]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_tx_tx_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_tx/tx_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_apb_state_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/apb_state_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_bit_cnt_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/bit_cnt_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_bit_cnt_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/bit_cnt_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_bit_cnt_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/bit_cnt_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_bit_cnt_reg[5]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/bit_cnt_reg[5]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_cmd_err_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/cmd_err_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_data_shift_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/data_shift_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_data_shift_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/data_shift_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_data_shift_reg[3]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/data_shift_reg[3]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_data_shift_reg[4]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/data_shift_reg[4]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_data_shift_reg[5]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/data_shift_reg[5]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_data_shift_reg[6]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/data_shift_reg[6]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_data_shift_reg[7]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/data_shift_reg[7]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_data_shift_reg[8]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/data_shift_reg[8]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_data_shift_reg[9]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/data_shift_reg[9]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_data_shift_reg[10]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/data_shift_reg[10]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_data_shift_reg[11]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/data_shift_reg[11]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_miso_reg_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/miso_reg_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_cfg_data_bits_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/cfg_data_bits_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_cfg_data_bits_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/cfg_data_bits_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_tx_data_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/tx_data_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_bit_idx_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/bit_idx_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_bit_idx_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/bit_idx_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_state_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/state_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_state_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/state_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_rx_tick_cnt_reg[3]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_rx/tick_cnt_reg[3]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_tx_bit_idx_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_tx/bit_idx_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_tx_bit_idx_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_tx/bit_idx_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_tx_bit_idx_reg[2]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_tx/bit_idx_reg[2]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_tx_state_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_tx/state_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_tx_state_reg[1]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_tx/state_reg[1]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_apb_uart_u_tx_tx_done_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_apb_uart/u_tx/tx_done_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_apb_err_reg/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/apb_err_reg",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_apb_state_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/apb_state_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_bit_cnt_reg[3]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/bit_cnt_reg[3]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_bit_cnt_reg[4]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/bit_cnt_reg[4]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_spi2apb_data_shift_reg[0]/U$1",
+   "Type": "DFF",
+   "Mapping": "/u_spi2apb/data_shift_reg[0]",
+   "Phase": "+",
+   "User Setup object phase inversion": "+",
+   "User Setup mapped object phase inversion": "",
+   "highlite": 0
+  }
+ ],
+ "cols": [
+  {
+   "key": "Object"
+  },
+  {
+   "key": "Type"
+  },
+  {
+   "key": "Mapping"
+  },
+  {
+   "key": "Phase"
+  },
+  {
+   "key": "User Setup object phase inversion"
+  },
+  {
+   "key": "User Setup mapped object phase inversion"
+  }
+ ],
+ "sort": [
+  "-highlite"
+ ]
+}

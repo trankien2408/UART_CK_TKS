@@ -1,0 +1,97 @@
+*----------------------------------------------------------------------------------------
+*	Innovus 21.19-s058_1 (64bit) 04/04/2024 09:59 (Linux 3.10.0-693.el7.x86_64)
+*	
+*
+* 	Date & Time:	2026-Dec-18 14:07:42 (2026-Dec-18 07:07:42 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: top_spi2apb_uart
+*
+*	Liberty Libraries used: 
+*	        view_ss_rcworst: /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib
+*
+*	Power Domain used: 
+*              Rail:       VPWR      Voltage:        1.6 
+*
+*       Power View : view_ss_rcworst
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: 0.200000
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile ./timingReports/top_spi2apb_uart_postCTS.power -leakage
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Leakage Power:         0.00472890 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Leakage       Percentage 
+                                Power         (%)        
+-----------------------------------------------------------------------------------------
+Sequential                      0.002983       63.08 
+Macro                                  0           0 
+IO                                     0           0 
+Combinational                   0.001557       32.93 
+Clock (Combinational)          1.293e-05      0.2734 
+Clock (Sequential)              0.000176       3.721 
+-----------------------------------------------------------------------------------------
+Total                           0.004729         100 
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Leakage       Percentage 
+                                Power         (%)        
+-----------------------------------------------------------------------------------------
+VPWR                      1.6   0.004729         100 
+
+
+Clock                           Leakage       Percentage 
+                                Power         (%)        
+-----------------------------------------------------------------------------------------
+clk                            0.0001889       3.994 
+-----------------------------------------------------------------------------------------
+Total (excluding duplicates)   0.0001889       3.994 
+-----------------------------------------------------------------------------------------
+Clock: clk
+Clock Period: 0.040000 usec 
+Clock Toggle Rate:    50.0000 Mhz 
+Clock Static Probability:  0.5000
+
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+*                Highest Average Power: u_apb_uart_u_tx_tx_done_reg (sky130_fd_sc_hd__dfsbp_1):        2.644e-05 
+*                Highest Leakage Power: u_apb_uart_u_tx_tx_done_reg (sky130_fd_sc_hd__dfsbp_1):        2.644e-05 
+*          Total Cap:      9.07403e-12 F
+*          Total instances in design:   847
+*          Total instances in design with no power:     0
+*          Total instances in design with no activity:     0
+*          Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+
+Total leakage power = 0.0047289 mW
+Cell usage statistics:  
+Library sky130_fd_sc_hd__ss_100C_1v60 , 847 cells ( 100.000000%) , 0.0047289 mW ( 100.000000%  ) 

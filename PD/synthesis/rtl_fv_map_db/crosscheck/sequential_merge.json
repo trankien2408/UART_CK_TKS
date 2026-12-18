@@ -1,0 +1,41 @@
+{
+ "filetype": "conformal-table",
+ "data": [
+  {
+   "Object": "/u_spi2apb/penable_reg",
+   "Type": "DFF",
+   "Design": "G",
+   "User Setup representative": "/u_spi2apb_apb_state_reg[1]",
+   "LEC representative": "/u_spi2apb/apb_state_reg[1]",
+   "User Setup phase": "+",
+   "LEC phase": "+",
+   "highlite": 0
+  }
+ ],
+ "cols": [
+  {
+   "key": "Object"
+  },
+  {
+   "key": "Type"
+  },
+  {
+   "key": "Design"
+  },
+  {
+   "key": "User Setup representative"
+  },
+  {
+   "key": "LEC representative"
+  },
+  {
+   "key": "User Setup phase"
+  },
+  {
+   "key": "LEC phase"
+  }
+ ],
+ "sort": [
+  "-highlite"
+ ]
+}

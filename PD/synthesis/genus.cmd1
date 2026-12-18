@@ -1,0 +1,7 @@
+# Cadence Genus(TM) Synthesis Solution, Version 21.19-s055_1, built May 29 2024 16:33:07
+
+# Date: Thu Dec 17 13:37:40 2026
+# Host: edabk (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (24cores*48cpus*2physical cpus*AMD EPYC 7402 24-Core Processor 512KB)
+# OS:   CentOS Linux release 7.9.2009 (Core)
+
+source run_genus_hd.tcl

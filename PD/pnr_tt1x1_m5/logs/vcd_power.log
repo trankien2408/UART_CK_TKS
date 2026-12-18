@@ -1,0 +1,2300 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v21.19-s058_1, built Thu Apr 4 09:59:17 PDT 2024
+Options:	-stylus -no_gui -batch -files vcd_power_and_conn.tcl -log logs/vcd_power.log 
+Date:		Fri Dec 18 14:11:26 2026
+Host:		edabk (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (24cores*48cpus*AMD EPYC 7402 24-Core Processor 512KB)
+OS:		CentOS Linux 7 (Core)
+
+License:
+		[14:11:26.445817] Configured Lic search path (21.01-s002): 5280@192.168.32.10
+
+		invs	Innovus Implementation System	21.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+
+
+Create and set the environment variable TMPDIR to /tmp/innovus_temp_14236_edabk_viethung_k67_bXLULB.
+
+Change the soft stacksize limit to 0.2%RAM (773 mbytes). Set global soft_stack_size_limit to change the value.
+
+**INFO:  MMMC transition support version v31-84 
+
+[INFO] Loading Pegasus 24.11 fill procedures
+**WARN: Tk package not loaded. The Pegasus fill DRC monitor is disabled.
+#@ Processing -files option
+@innovus 1> source vcd_power_and_conn.tcl
+#@ Begin verbose source (pre): source vcd_power_and_conn.tcl
+@@file 1: read_db dbs/top_spi2apb_uart_hd_c2_tt1x1_m5
+#% Begin load design ... (date=12/18 14:11:47, mem=680.2M)
+AAE_INFO: switching -siAware from false to true ...
+AAE_INFO: The setting is changed from false to true in setDelayCalMode -SIAware
+##  Process: 130           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+**WARN: (IMPUDM-33):	Global variable "timing_enable_separate_device_slew_effect_sensitivities" is obsolete and will be removed in a future release. The obsolete variable still works in this release, but to avoid this warning and to ensure compatibility with future releases, remove the obsolete variable from your script.
+**WARN: (IMPUDM-33):	Global variable "timing_enable_separate_device_slew_effect_sensitivities" is obsolete and will be removed in a future release. The obsolete variable still works in this release, but to avoid this warning and to ensure compatibility with future releases, remove the obsolete variable from your script.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_separate_device_slew_effect_sensitivities' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPUDM-33):	Global variable "timing_enable_separate_device_slew_effect_sensitivities" is obsolete and will be removed in a future release. The obsolete variable still works in this release, but to avoid this warning and to ensure compatibility with future releases, remove the obsolete variable from your script.
+**WARN: (IMPUDM-33):	Global variable "ptnAssignPinsOnLayerM1" is obsolete and will be removed in a future release. The obsolete variable still works in this release, but to avoid this warning and to ensure compatibility with future releases, remove the obsolete variable from your script.
+Loading design 'top_spi2apb_uart' saved by 'Innovus' '21.19-s058_1' on 'Fri Dec 18 14:11:19 2026'.
+Reading lib_ss timing library '/PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__lpflow_decapkapwr_8'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__lpflow_decapkapwr_6'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__lpflow_decapkapwr_4'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__lpflow_decapkapwr_3'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__lpflow_decapkapwr_12'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__lpflow_bleeder_1'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__diode_2'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__decap_8'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__decap_6'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__decap_4'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__decap_3'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__decap_12'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib)
+Read 428 cells in library 'sky130_fd_sc_hd__ss_100C_1v60' 
+Reading lib_ff timing library '/PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib' ...
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_dc' used in group 'dc_current' on line 581 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The dc_current group 'ccsn_dc' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for dc_current group 'ccsn_dc' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 581)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_ovrf' used in group 'vector' on line 633 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_ovrf' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_ovrf' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 633)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_ovrf' used in group 'vector' on line 639 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_ovrf' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_ovrf' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 639)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_ovrf' used in group 'vector' on line 619 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_ovrf' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_ovrf' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 619)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_ovrf' used in group 'vector' on line 625 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_ovrf' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_ovrf' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 625)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_pnlh' used in group 'vector' on line 698 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_pnlh' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_pnlh' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 698)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_pnlh' used in group 'vector' on line 705 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_pnlh' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_pnlh' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 705)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_pnlh' used in group 'vector' on line 712 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_pnlh' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_pnlh' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 712)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_pnlh' used in group 'vector' on line 719 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_pnlh' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_pnlh' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 719)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_pnlh' used in group 'vector' on line 726 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_pnlh' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_pnlh' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 726)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_pnlh' used in group 'vector' on line 733 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_pnlh' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_pnlh' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 733)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_pnlh' used in group 'vector' on line 740 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_pnlh' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_pnlh' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 740)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_pnlh' used in group 'vector' on line 647 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_pnlh' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_pnlh' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 647)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_pnlh' used in group 'vector' on line 654 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_pnlh' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_pnlh' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 654)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_pnlh' used in group 'vector' on line 661 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_pnlh' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_pnlh' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 661)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_pnlh' used in group 'vector' on line 668 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_pnlh' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_pnlh' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 668)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_pnlh' used in group 'vector' on line 675 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_pnlh' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_pnlh' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 675)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_pnlh' used in group 'vector' on line 682 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_pnlh' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_pnlh' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 682)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_pnlh' used in group 'vector' on line 689 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The vector group 'ccsn_pnlh' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for vector group 'ccsn_pnlh' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 689)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_first_stage' on line 580. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1175):	Template name 'ccsn_dc' used in group 'dc_current' on line 751 is not defined in the library. To fix this issue, define the missing template in the library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1256):	The dc_current group 'ccsn_dc' is being ignored due to errors in this group. This group will be excluded for any further library checks. Refer to the previous messages issued for dc_current group 'ccsn_dc' to find the details of the issues in this group. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib, Line 751)
+Message <TECHLIB-1175> has exceeded the message display limit of '20'. Use 'set_message -no_limit -id list_of_msgIDs' to reset the message limit.
+Message <TECHLIB-1256> has exceeded the message display limit of '20'. Use 'set_message -no_limit -id list_of_msgIDs' to reset the message limit.
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_last_stage' on line 750. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_first_stage' on line 993. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_last_stage' on line 1163. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_first_stage' on line 1406. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_last_stage' on line 1576. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_first_stage' on line 1819. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_last_stage' on line 1989. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_first_stage' on line 2232. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_last_stage' on line 2402. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_first_stage' on line 3041. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_last_stage' on line 3211. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_first_stage' on line 3454. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_last_stage' on line 3624. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_first_stage' on line 3867. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_last_stage' on line 4037. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_first_stage' on line 4280. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_last_stage' on line 4450. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_first_stage' on line 4693. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**ERROR: (TECHLIB-1173):	The 'dc_current' attribute has not been defined for group 'ccsn_last_stage' on line 4863. This may lead to undesirable analysis results. To fix this issue, define the missing attribute in library. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+Message <TECHLIB-1173> has exceeded the message display limit of '20'. Use 'set_message -no_limit -id list_of_msgIDs' to reset the message limit.
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__lpflow_decapkapwr_8'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__lpflow_decapkapwr_6'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__lpflow_decapkapwr_4'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__lpflow_decapkapwr_3'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__lpflow_decapkapwr_12'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__lpflow_bleeder_1'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__diode_2'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__decap_8'. The cell will only be used for analysis. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+Message <TECHLIB-302> has exceeded the message display limit of '20'. Use 'set_message -no_limit -id list_of_msgIDs' to reset the message limit.
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbn_1' and for pin 'CLK_N', with  related_pin 'CLK_N' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ff_n40C_1v95' is not defined in the cell 'sky130_fd_sc_hd__dfbbn_1' in library 'sky130_fd_sc_hd__ss_100C_1v60'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbn_1' and for pin 'CLK_N', with  related_pin 'CLK_N' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ss_100C_1v60' is not defined in the cell 'sky130_fd_sc_hd__dfbbn_1' in library 'sky130_fd_sc_hd__ff_n40C_1v95'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbn_1' and for pin 'RESET_B', with  related_pin 'RESET_B' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ff_n40C_1v95' is not defined in the cell 'sky130_fd_sc_hd__dfbbn_1' in library 'sky130_fd_sc_hd__ss_100C_1v60'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbn_1' and for pin 'RESET_B', with  related_pin 'RESET_B' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ss_100C_1v60' is not defined in the cell 'sky130_fd_sc_hd__dfbbn_1' in library 'sky130_fd_sc_hd__ff_n40C_1v95'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbn_1' and for pin 'SET_B', with  related_pin 'SET_B' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ff_n40C_1v95' is not defined in the cell 'sky130_fd_sc_hd__dfbbn_1' in library 'sky130_fd_sc_hd__ss_100C_1v60'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbn_1' and for pin 'SET_B', with  related_pin 'SET_B' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ss_100C_1v60' is not defined in the cell 'sky130_fd_sc_hd__dfbbn_1' in library 'sky130_fd_sc_hd__ff_n40C_1v95'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbn_2' and for pin 'CLK_N', with  related_pin 'CLK_N' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ff_n40C_1v95' is not defined in the cell 'sky130_fd_sc_hd__dfbbn_2' in library 'sky130_fd_sc_hd__ss_100C_1v60'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbn_2' and for pin 'CLK_N', with  related_pin 'CLK_N' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ss_100C_1v60' is not defined in the cell 'sky130_fd_sc_hd__dfbbn_2' in library 'sky130_fd_sc_hd__ff_n40C_1v95'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbn_2' and for pin 'RESET_B', with  related_pin 'RESET_B' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ff_n40C_1v95' is not defined in the cell 'sky130_fd_sc_hd__dfbbn_2' in library 'sky130_fd_sc_hd__ss_100C_1v60'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbn_2' and for pin 'RESET_B', with  related_pin 'RESET_B' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ss_100C_1v60' is not defined in the cell 'sky130_fd_sc_hd__dfbbn_2' in library 'sky130_fd_sc_hd__ff_n40C_1v95'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbn_2' and for pin 'SET_B', with  related_pin 'SET_B' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ff_n40C_1v95' is not defined in the cell 'sky130_fd_sc_hd__dfbbn_2' in library 'sky130_fd_sc_hd__ss_100C_1v60'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbn_2' and for pin 'SET_B', with  related_pin 'SET_B' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ss_100C_1v60' is not defined in the cell 'sky130_fd_sc_hd__dfbbn_2' in library 'sky130_fd_sc_hd__ff_n40C_1v95'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbp_1' and for pin 'CLK', with  related_pin 'CLK' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ff_n40C_1v95' is not defined in the cell 'sky130_fd_sc_hd__dfbbp_1' in library 'sky130_fd_sc_hd__ss_100C_1v60'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbp_1' and for pin 'CLK', with  related_pin 'CLK' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ss_100C_1v60' is not defined in the cell 'sky130_fd_sc_hd__dfbbp_1' in library 'sky130_fd_sc_hd__ff_n40C_1v95'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbp_1' and for pin 'RESET_B', with  related_pin 'RESET_B' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ff_n40C_1v95' is not defined in the cell 'sky130_fd_sc_hd__dfbbp_1' in library 'sky130_fd_sc_hd__ss_100C_1v60'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbp_1' and for pin 'RESET_B', with  related_pin 'RESET_B' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ss_100C_1v60' is not defined in the cell 'sky130_fd_sc_hd__dfbbp_1' in library 'sky130_fd_sc_hd__ff_n40C_1v95'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbp_1' and for pin 'SET_B', with  related_pin 'SET_B' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ff_n40C_1v95' is not defined in the cell 'sky130_fd_sc_hd__dfbbp_1' in library 'sky130_fd_sc_hd__ss_100C_1v60'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfbbp_1' and for pin 'SET_B', with  related_pin 'SET_B' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ss_100C_1v60' is not defined in the cell 'sky130_fd_sc_hd__dfbbp_1' in library 'sky130_fd_sc_hd__ff_n40C_1v95'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfrbp_1' and for pin 'CLK', with  related_pin 'CLK' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ff_n40C_1v95' is not defined in the cell 'sky130_fd_sc_hd__dfrbp_1' in library 'sky130_fd_sc_hd__ss_100C_1v60'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+**WARN: (TECHLIB-1442):	The timing arc defined for cell 'sky130_fd_sc_hd__dfrbp_1' and for pin 'CLK', with  related_pin 'CLK' and  timing_type 'min_pulse_width'  in library 'sky130_fd_sc_hd__ss_100C_1v60' is not defined in the cell 'sky130_fd_sc_hd__dfrbp_1' in library 'sky130_fd_sc_hd__ff_n40C_1v95'. (File /PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib)
+Message <TECHLIB-1442> has exceeded the message display limit of '20'. Use 'set_message -no_limit -id list_of_msgIDs' to reset the message limit.
+Read 428 cells in library 'sky130_fd_sc_hd__ff_n40C_1v95' 
+tc_ss tc_tt tc_ff
+rc_typ rc_rcworst rc_rcbest rc_cworst rc_cbest
+
+Loading LEF file /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/libs/lef/sky130_fd_sc_hd__nom.tlef ...
+
+Loading LEF file /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/libs/lef/sky130_fd_sc_hd.lef ...
+WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/libs/lef/sky130_fd_sc_hd.lef at line 2.
+**WARN: (IMPLF-108):	There is no overlap layer defined in any LEF file
+so you are unable to create rectilinear partition in a hierarchical flow.
+Set DBUPerIGU to M1 pitch 460.
+**WARN: (IMPLF-201):	Pin 'X' in macro 'sky130_fd_sc_hd__probec_p_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'X' in macro 'sky130_fd_sc_hd__probe_p_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'LO' in macro 'sky130_fd_sc_hd__macro_sparecell' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'HI' in macro 'sky130_fd_sc_hd__conb_1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'LO' in macro 'sky130_fd_sc_hd__conb_1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Loading view definition file from /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/viewDefinition.tcl
+% Begin Load netlist data ... (date=12/18 14:11:49, mem=702.3M)
+*** Begin netlist parsing (mem=974.2M) ***
+Created 428 new cells from 2 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilogBinary netlist '/home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/vbin/top_spi2apb_uart.v.bin'
+
+*** Memory Usage v#1 (Current mem = 989.219M, initial mem = 487.113M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=989.2M) ***
+% End Load netlist data ... (date=12/18 14:11:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=711.8M, current mem=711.8M)
+Set top cell to top_spi2apb_uart.
+Hooked 856 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell top_spi2apb_uart ...
+*** Netlist is unique.
+** info: there are 877 modules.
+** info: there are 857 stdCell insts.
+
+*** Memory Usage v#1 (Current mem = 1032.645M, initial mem = 487.113M) ***
+*info: set bottom ioPad orient R0
+Adjust met3 preferred direction offset from 0.34 to 0.17.
+Adjust met4 preferred direction offset from 0.46 to 0.23.
+Adjust met5 preferred direction offset from 1.7 to 0.17.
+Start create_tracks
+Generated pitch 3.66 in met5 is different from 3.4 defined in technology file in preferred direction.
+Generated pitch 0.69 in met4 is different from 0.92 defined in technology file in preferred direction.
+Generated pitch 0.61 in met3 is different from 0.68 defined in technology file in preferred direction.
+Loading preference file /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/gui.pref.tcl ...
+##  Process: 130           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+Effort level <high> specified for reg2cgate path_group
+Slack adjustment of -0 applied on reg2cgate path_group
+Effort level <high> specified for reg2reg path_group
+Slack adjustment of -0 applied on reg2reg path_group
+Slack adjustment of -0 applied on <default> path group
+Effort level <high> specified for tdgp_reg2reg_default path_group
+Slack adjustment of -0 applied on tdgp_reg2reg_default path_group
+**WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+add_rings command will avoid shorts while creating rings.
+The ring targets are set to core/block ring wires.
+Change floorplan default-technical-site to 'unithd'.
+*Info: initialize multi-corner CTS.
+Reading lib_tt timing library '/PDK/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib' ...
+Read 428 cells in library 'sky130_fd_sc_hd__tt_025C_1v80' 
+Total number of combinational cells: 319
+Total number of sequential cells: 68
+Total number of tristate cells: 13
+Total number of level shifter cells: 7
+Total number of power gating cells: 0
+Total number of isolation cells: 11
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 10
+List of usable buffers: sky130_fd_sc_hd__buf_1 sky130_fd_sc_hd__buf_12 sky130_fd_sc_hd__buf_16 sky130_fd_sc_hd__buf_2 sky130_fd_sc_hd__buf_4 sky130_fd_sc_hd__buf_6 sky130_fd_sc_hd__buf_8 sky130_fd_sc_hd__clkbuf_1 sky130_fd_sc_hd__clkbuf_16 sky130_fd_sc_hd__clkbuf_2 sky130_fd_sc_hd__clkbuf_4 sky130_fd_sc_hd__clkbuf_8 sky130_fd_sc_hd__dlymetal6s2s_1 sky130_fd_sc_hd__probec_p_8 sky130_fd_sc_hd__probe_p_8
+Total number of usable buffers: 15
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: sky130_fd_sc_hd__bufinv_16 sky130_fd_sc_hd__clkinv_1 sky130_fd_sc_hd__bufinv_8 sky130_fd_sc_hd__clkinv_16 sky130_fd_sc_hd__clkinv_2 sky130_fd_sc_hd__clkinv_4 sky130_fd_sc_hd__clkinv_8 sky130_fd_sc_hd__inv_1 sky130_fd_sc_hd__clkinvlp_2 sky130_fd_sc_hd__clkinvlp_4 sky130_fd_sc_hd__inv_12 sky130_fd_sc_hd__inv_16 sky130_fd_sc_hd__inv_2 sky130_fd_sc_hd__inv_4 sky130_fd_sc_hd__inv_6 sky130_fd_sc_hd__inv_8
+Total number of usable inverters: 16
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: sky130_fd_sc_hd__bufbuf_16 sky130_fd_sc_hd__bufbuf_8 sky130_fd_sc_hd__clkdlybuf4s15_1 sky130_fd_sc_hd__clkdlybuf4s15_2 sky130_fd_sc_hd__clkdlybuf4s18_1 sky130_fd_sc_hd__clkdlybuf4s18_2 sky130_fd_sc_hd__clkdlybuf4s25_1 sky130_fd_sc_hd__clkdlybuf4s50_1 sky130_fd_sc_hd__clkdlybuf4s25_2 sky130_fd_sc_hd__clkdlybuf4s50_2 sky130_fd_sc_hd__dlygate4sd2_1 sky130_fd_sc_hd__dlygate4sd1_1 sky130_fd_sc_hd__dlygate4sd3_1 sky130_fd_sc_hd__dlymetal6s6s_1 sky130_fd_sc_hd__dlymetal6s4s_1
+Total number of identified usable delay cells: 15
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+Reading floorplan file - /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/top_spi2apb_uart.fp.gz (mem = 1343.6M).
+% Begin Load floorplan data ... (date=12/18 14:11:51, mem=1057.5M)
+*info: reset 949 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 161000 111520)
+Adjust met3 preferred direction offset from 0.34 to 0.17.
+Adjust met4 preferred direction offset from 0.46 to 0.23.
+Adjust met5 preferred direction offset from 1.7 to 0.17.
+Start create_tracks
+Generated pitch 3.66 in met5 is different from 3.4 defined in technology file in preferred direction.
+Generated pitch 0.69 in met4 is different from 0.92 defined in technology file in preferred direction.
+Generated pitch 0.61 in met3 is different from 0.68 defined in technology file in preferred direction.
+ ... processed partition successfully.
+Reading binary special route file /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/top_spi2apb_uart.fp.spr.gz (Created by Innovus v21.19-s058_1 on Fri Dec 18 14:11:17 2026, version: 1)
+Convert 0 swires and 0 svias from compressed groups
+38 swires and 74 svias were compressed
+38 swires and 74 svias were decompressed from small or sparse groups
+Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1058.2M, current mem=1058.2M)
+There are 14 nets with weight being set
+There are 14 nets with bottomPreferredRoutingLayer being set
+There are 14 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Delete all existing relative floorplan constraints.
+% End Load floorplan data ... (date=12/18 14:11:51, total cpu=0:00:00.1, real=0:00:00.0, peak res=1059.3M, current mem=1059.3M)
+Reading congestion map file /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/top_spi2apb_uart.route.congmap.gz ...
+% Begin Load SymbolTable ... (date=12/18 14:11:51, mem=1059.5M)
+Suppress "**WARN ..." messages.
+Un-suppress "**WARN ..." messages.
+% End Load SymbolTable ... (date=12/18 14:11:52, total cpu=0:00:00.0, real=0:00:01.0, peak res=1060.0M, current mem=1059.9M)
+Loading place ...
+% Begin Load placement data ... (date=12/18 14:11:52, mem=1059.3M)
+Reading placement file - /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/top_spi2apb_uart.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v21.19-s058_1 on Fri Dec 18 14:11:17 2026, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 1 views from Binary DB for adaptive view pruning
+view_ss_rcworst
+*** Checked 6 GNC rules.
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1346.6M) ***
+Total net length = 1.478e+04 (7.712e+03 7.072e+03) (ext = 9.920e+02)
+% End Load placement data ... (date=12/18 14:11:52, total cpu=0:00:00.0, real=0:00:00.0, peak res=1060.6M, current mem=1060.5M)
+Reading PG file /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/top_spi2apb_uart.pg.gz, version#2, (Created by Innovus v21.19-s058_1 on       Fri Dec 18 14:11:17 2026)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1343.6M) ***
+% Begin Load routing data ... (date=12/18 14:11:52, mem=1060.9M)
+Reading routing file - /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/top_spi2apb_uart.route.gz.
+Reading Innovus routing data (Created by Innovus v21.19-s058_1 on Fri Dec 18 14:11:17 2026 Format: 20.1) ...
+*** Total 921 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1344.6M) ***
+% End Load routing data ... (date=12/18 14:11:52, total cpu=0:00:00.0, real=0:00:01.0, peak res=1063.3M, current mem=1062.3M)
+Loading Drc markers ...
+... 1153 markers are loaded ...
+... 0 geometry drc markers are loaded ...
+... 0 antenna drc markers are loaded ...
+TAT_INFO: restoreCongMap REAL = 1 : CPU = 0 : MEM = 0.
+Reading property file /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/top_spi2apb_uart.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1347.6M) ***
+Reading dirtyarea snapshot file /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/top_spi2apb_uart.db.da.gz (Create by Innovus v21.19-s058_1 on Fri Dec 18 14:11:17 2026, version: 6).
+add_rings command will avoid shorts while creating rings.
+The ring targets are set to core/block ring wires.
+Change floorplan default-technical-site to 'unithd'.
+** WARN:  (VOLTUS_POWR-3212): The 'set_power_analysis_mode -leakage_power_view |-dynamic_power_view|-analysis_view' will be obsolete in 18.20 release. Use 'set_analysis_view -leakage <> | -dynamic <>' to set leakage and dynamic power views.
+
+Loading preRoute extraction data from directory '/home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/extraction/' ...
+Extraction setup Started 
+Initializing multi-corner RC extraction with 3 active RC Corners ...
+Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For post_route extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+Generating auto layer map file.
+Loading preRoute extracted patterns from file '/home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/top_spi2apb_uart.techData.gz' ...
+Importing multi-corner technology file(s) for preRoute extraction...
+/home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/libs/mmmc/rc_typ/sky130qrc.tch
+Generating auto layer map file.
+Completed (cpu: 0:00:02.3 real: 0:00:03.0)
+Set Shrink Factor to 1.00000
+Summary of Active RC-Corners : 
+ 
+ Analysis View: view_ss_rcworst
+    RC-Corner Name        : rc_rcworst
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 100 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1.15
+    RC-Corner PreRoute Cap Factor         : 1.15
+    RC-Corner PostRoute Res Factor        : 1 {1.15 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1.15 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1.15 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1.15	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1.15	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1.15 1 1} 	[Derived from postRoute_cap (effortLevel medium)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1.15 1 1} 	[Derived from postRoute_res (effortLevel medium)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1.15 1 1} 	[Derived from postRoute_xcap (effortLevel medium)]
+    RC-Corner Technology file: '/home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/libs/mmmc/rc_typ/sky130qrc.tch'
+ 
+ Analysis View: view_tt
+    RC-Corner Name        : rc_typ
+    RC-Corner Index       : 1
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel medium)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel medium)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 	[Derived from postRoute_xcap (effortLevel medium)]
+    RC-Corner Technology file: '/home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/libs/mmmc/rc_typ/sky130qrc.tch'
+ 
+ Analysis View: view_ff_rcbest
+    RC-Corner Name        : rc_rcbest
+    RC-Corner Index       : 2
+    RC-Corner Temperature : -40 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 0.85
+    RC-Corner PreRoute Cap Factor         : 0.85
+    RC-Corner PostRoute Res Factor        : 1 {0.85 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {0.85 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {0.85 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 0.85	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 0.85	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {0.85 1 1} 	[Derived from postRoute_cap (effortLevel medium)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {0.85 1 1} 	[Derived from postRoute_res (effortLevel medium)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {0.85 1 1} 	[Derived from postRoute_xcap (effortLevel medium)]
+    RC-Corner Technology file: '/home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/libs/mmmc/rc_typ/sky130qrc.tch'
+Initializing multi-corner resistance tables ...
+Default value for post_route extraction mode's extract_rc_effort_level (extract_rc_effort_level option of set_db) changed to 'medium'.
+Start generating vias ..
+#Skip building auto via since it is not turned on.
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Via generation completed.
+% Begin Load power constraints ... (date=12/18 14:11:58, mem=1112.6M)
+source /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/top_spi2apb_uart_power_constraints.tcl
+** INFO:  (VOLTUS_POWR-3229): Using user defined default frequency 25MHz for power calculation.
+
+'set_default_switching_activity' finished successfully.
+** WARN:  (VOLTUS_POWR-3212): The 'set_power_analysis_mode -leakage_power_view |-dynamic_power_view|-analysis_view' will be obsolete in 18.20 release. Use 'set_analysis_view -leakage <> | -dynamic <>' to set leakage and dynamic power views.
+
+% End Load power constraints ... (date=12/18 14:11:58, total cpu=0:00:00.0, real=0:00:00.0, peak res=1119.1M, current mem=1119.1M)
+dc_tt_typ dc_ff_rcbest dc_ss_rcworst dc_ff_cbest dc_ss_cworst
+% Begin load AAE data ... (date=12/18 14:11:58, mem=1163.1M)
+AAE DB initialization (MEM=1482.06 CPU=0:00:00.0 REAL=0:00:00.0) 
+% End load AAE data ... (date=12/18 14:11:59, total cpu=0:00:00.6, real=0:00:01.0, peak res=1168.4M, current mem=1168.4M)
+Restoring CCOpt config...
+  Extracting original clock gating for clk...
+    clock_tree clk contains 154 sinks and 11 clock gates.
+  Extracting original clock gating for clk done.
+  The skew group clk/cm_func was created. It contains 154 sinks and 1 sources.
+  The skew group clk/cm_func was created. It contains 154 sinks and 1 sources.
+Restoring CCOpt config done.
+Total number of combinational cells: 319
+Total number of sequential cells: 68
+Total number of tristate cells: 13
+Total number of level shifter cells: 7
+Total number of power gating cells: 0
+Total number of isolation cells: 11
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 10
+List of usable buffers: sky130_fd_sc_hd__buf_1 sky130_fd_sc_hd__buf_12 sky130_fd_sc_hd__buf_16 sky130_fd_sc_hd__buf_2 sky130_fd_sc_hd__buf_4 sky130_fd_sc_hd__buf_6 sky130_fd_sc_hd__buf_8 sky130_fd_sc_hd__clkbuf_1 sky130_fd_sc_hd__clkbuf_16 sky130_fd_sc_hd__clkbuf_2 sky130_fd_sc_hd__clkbuf_4 sky130_fd_sc_hd__clkbuf_8 sky130_fd_sc_hd__probe_p_8
+Total number of usable buffers: 13
+List of unusable buffers: sky130_fd_sc_hd__dlymetal6s2s_1 sky130_fd_sc_hd__probec_p_8
+Total number of unusable buffers: 2
+List of usable inverters: sky130_fd_sc_hd__bufinv_16 sky130_fd_sc_hd__clkinv_1 sky130_fd_sc_hd__bufinv_8 sky130_fd_sc_hd__clkinv_16 sky130_fd_sc_hd__clkinv_2 sky130_fd_sc_hd__clkinv_4 sky130_fd_sc_hd__clkinv_8 sky130_fd_sc_hd__inv_1 sky130_fd_sc_hd__clkinvlp_2 sky130_fd_sc_hd__clkinvlp_4 sky130_fd_sc_hd__inv_12 sky130_fd_sc_hd__inv_16 sky130_fd_sc_hd__inv_2 sky130_fd_sc_hd__inv_4 sky130_fd_sc_hd__inv_6 sky130_fd_sc_hd__inv_8
+Total number of usable inverters: 16
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: sky130_fd_sc_hd__bufbuf_16 sky130_fd_sc_hd__bufbuf_8
+Total number of identified usable delay cells: 2
+List of identified unusable delay cells: sky130_fd_sc_hd__clkdlybuf4s15_1 sky130_fd_sc_hd__clkdlybuf4s15_2 sky130_fd_sc_hd__clkdlybuf4s18_1 sky130_fd_sc_hd__clkdlybuf4s18_2 sky130_fd_sc_hd__clkdlybuf4s25_1 sky130_fd_sc_hd__clkdlybuf4s50_1 sky130_fd_sc_hd__clkdlybuf4s25_2 sky130_fd_sc_hd__clkdlybuf4s50_2 sky130_fd_sc_hd__dlygate4sd2_1 sky130_fd_sc_hd__dlygate4sd1_1 sky130_fd_sc_hd__dlygate4sd3_1 sky130_fd_sc_hd__dlymetal6s6s_1 sky130_fd_sc_hd__dlymetal6s4s_1
+Total number of identified unusable delay cells: 13
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+timing_enable_separate_device_slew_effect_sensitivities
+#% End load design ... (date=12/18 14:11:59, total cpu=0:00:07.4, real=0:00:12.0, peak res=1197.6M, current mem=1171.9M)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-201            5  Pin '%s' in macro '%s' has no ANTENNADIF...
+WARNING   IMPLF-108            1  There is no overlap layer defined in any...
+WARNING   IMPDBTCL-321         1  The attribute '%s' still works but will ...
+WARNING   IMPCTE-107           1  The following globals have been obsolete...
+WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+WARNING   IMPUDM-33            4  Global variable "%s" is obsolete and wil...
+WARNING   TECHLIB-302         36  No function defined for cell '%s'. The c...
+ERROR     TECHLIB-1173      2529  The '%s' attribute has not been defined ...
+ERROR     TECHLIB-1175     52956  Template name '%s' used in group '%s' on...
+ERROR     TECHLIB-1256     52956  The %s is being ignored due to errors in...
+WARNING   TECHLIB-1442       339  The timing arc defined for cell '%s' and...
+*** Message Summary: 388 warning(s), 108441 error(s)
+
+@file 2: set sig_nets [get_db [get_db nets -if {! .is_power && ! .is_ground}] .name]
+@@file 3: check_connectivity -nets $sig_nets -out_file reports/conn_signal.rpt
+VERIFY_CONNECTIVITY use new engine.
+
+******** Start: VERIFY CONNECTIVITY ********
+Start Time: Fri Dec 18 14:11:59 2026
+
+Design Name: top_spi2apb_uart
+Database Units: 1000
+Design Boundary: (0.0000, 0.0000) (161.0000, 111.5200)
+Error Limit = 1000; Warning Limit = 50
+Check specified nets
+*** Checking Net ui_in[7]
+*** Checking Net ui_in[6]
+*** Checking Net ui_in[5]
+*** Checking Net ui_in[4]
+*** Checking Net ui_in[3]
+*** Checking Net ui_in[2]
+*** Checking Net ui_in[1]
+*** Checking Net ui_in[0]
+*** Checking Net uo_out[7]
+*** Checking Net uo_out[6]
+*** Checking Net uo_out[5]
+*** Checking Net uo_out[4]
+*** Checking Net uo_out[3]
+*** Checking Net uo_out[2]
+*** Checking Net uo_out[1]
+*** Checking Net uo_out[0]
+*** Checking Net uio_in[7]
+*** Checking Net uio_in[6]
+*** Checking Net uio_in[5]
+*** Checking Net uio_in[4]
+*** Checking Net uio_in[3]
+*** Checking Net uio_in[2]
+*** Checking Net uio_in[1]
+*** Checking Net uio_in[0]
+*** Checking Net uio_out[7]
+*** Checking Net uio_out[6]
+*** Checking Net uio_out[5]
+*** Checking Net uio_out[4]
+*** Checking Net uio_out[3]
+*** Checking Net uio_out[2]
+*** Checking Net uio_out[1]
+*** Checking Net uio_out[0]
+*** Checking Net uio_oe[7]
+*** Checking Net uio_oe[6]
+*** Checking Net uio_oe[5]
+*** Checking Net uio_oe[4]
+*** Checking Net uio_oe[3]
+*** Checking Net uio_oe[2]
+*** Checking Net uio_oe[1]
+*** Checking Net uio_oe[0]
+*** Checking Net ena
+*** Checking Net clk
+*** Checking Net rst_n
+*** Checking Net FE_PHN131_ui_in_1
+*** Checking Net FE_PHN130_ui_in_2
+*** Checking Net FE_PHN129_ui_in_0
+*** Checking Net FE_PHN128_ui_in_3
+*** Checking Net FE_PHN127_ui_in_4
+*** Checking Net FE_PHN126_ui_in_3
+*** Checking Net FE_PHN125_ui_in_4
+*** Checking Net FE_PHN124_ui_in_0
+*** Checking Net FE_PHN123_ui_in_1
+*** Checking Net FE_PHN122_ui_in_2
+*** Checking Net FE_OFN659_u_spi2apb_cmd_reg_7
+*** Checking Net FE_OFN652_n_602
+*** Checking Net FE_OFN651_u_apb_uart_rx_read_clr
+*** Checking Net FE_OFN650_u_apb_uart_u_rx_rx_sync
+*** Checking Net FE_OFN646_n_555
+*** Checking Net FE_OFN645_n_577
+*** Checking Net FE_OFN643_n_231
+*** Checking Net CTS_3
+*** Checking Net CTS_2
+*** Checking Net TIE_LTIE_LONET
+*** Checking Net TIE_LTIE_HINET
+*** Checking Net n_166
+*** Checking Net n_115
+*** Checking Net n_58
+*** Checking Net n_53
+*** Checking Net n_52
+*** Checking Net n_42
+*** Checking Net n_26
+*** Checking Net n_19
+*** Checking Net n_18
+*** Checking Net n_17
+*** Checking Net n_16
+*** Checking Net n_15
+*** Checking Net n_14
+*** Checking Net n_13
+*** Checking Net n_12
+*** Checking Net n_11
+*** Checking Net n_10
+*** Checking Net FE_OFN641_n_304
+*** Checking Net FE_OFN75_n_225
+*** Checking Net FE_OFN74_n_164
+*** Checking Net FE_OFN73_n_397
+*** Checking Net FE_OFN53_n_391
+*** Checking Net FE_OFN51_n_351
+*** Checking Net FE_OFN48_n_275
+*** Checking Net FE_OFN45_n_252
+*** Checking Net FE_OFN40_n_634
+*** Checking Net FE_OFN39_n_615
+*** Checking Net FE_OFN37_n_552
+*** Checking Net FE_OFN34_n_188
+*** Checking Net FE_OFN31_FE_DBTN0_n_724
+*** Checking Net FE_OFN30_FE_DBTN0_n_724
+*** Checking Net FE_OFN27_u_apb_uart_u_baud_n_72
+*** Checking Net FE_OFN26_u_apb_uart_tick
+*** Checking Net FE_OFN23_u_apb_uart_rx_busy
+*** Checking Net FE_OFN22_u_apb_uart_rx_busy
+*** Checking Net FE_OFN21_n_724
+*** Checking Net FE_OFN18_n_22
+*** Checking Net FE_OFN17_n_20
+*** Checking Net FE_OFN16_n_3
+*** Checking Net FE_OFN15_n_2
+*** Checking Net FE_OFN14_u_apb_uart_cfg_data_bits_0
+*** Checking Net FE_OFN12_u_apb_uart_u_rx_state_1
+*** Checking Net FE_OFN11_u_spi2apb_cs_n_sync_1
+*** Checking Net FE_OFN10_rst_sync_1
+*** Checking Net FE_OFN9_rst_sync_1
+*** Checking Net FE_OFN8_rst_sync_1
+*** Checking Net FE_OFN7_rst_sync_1
+*** Checking Net FE_OFN6_rst_sync_1
+*** Checking Net FE_OFN5_rst_sync_1
+*** Checking Net FE_OFN4_rst_sync_1
+*** Checking Net FE_OFN3_rst_sync_1
+*** Checking Net FE_OFN2_uo_out_3
+*** Checking Net FE_OFN1_uo_out_4
+*** Checking Net FE_OFN0_uo_out_5
+*** Checking Net FE_RN_0_0
+*** Checking Net FE_DBTN0_n_724
+*** Checking Net u_spi2apb_mosi_sync[1]
+*** Checking Net u_spi2apb_mosi_sync[0]
+*** Checking Net u_spi2apb_data_shift[15]
+*** Checking Net u_spi2apb_data_shift[14]
+*** Checking Net u_spi2apb_data_shift[13]
+*** Checking Net u_spi2apb_data_shift[12]
+*** Checking Net u_spi2apb_data_shift[11]
+*** Checking Net u_spi2apb_data_shift[10]
+*** Checking Net u_spi2apb_data_shift[9]
+*** Checking Net u_spi2apb_data_shift[8]
+*** Checking Net u_spi2apb_data_shift[7]
+*** Checking Net u_spi2apb_data_shift[6]
+*** Checking Net u_spi2apb_data_shift[5]
+*** Checking Net u_spi2apb_data_shift[4]
+*** Checking Net u_spi2apb_data_shift[3]
+*** Checking Net u_spi2apb_data_shift[2]
+*** Checking Net u_spi2apb_data_shift[1]
+*** Checking Net u_spi2apb_data_shift[0]
+*** Checking Net rst_sync[1]
+*** Checking Net rst_sync[0]
+*** Checking Net u_apb_uart_baud_div_int[11]
+*** Checking Net u_apb_uart_baud_div_int[10]
+*** Checking Net u_apb_uart_baud_div_int[9]
+*** Checking Net u_apb_uart_baud_div_int[8]
+*** Checking Net u_apb_uart_baud_div_int[7]
+*** Checking Net u_apb_uart_baud_div_int[6]
+*** Checking Net u_apb_uart_baud_div_int[5]
+*** Checking Net u_apb_uart_baud_div_int[4]
+*** Checking Net u_apb_uart_baud_div_int[3]
+*** Checking Net u_apb_uart_baud_div_int[2]
+*** Checking Net u_apb_uart_baud_div_int[1]
+*** Checking Net u_apb_uart_baud_div_int[0]
+*** Checking Net u_apb_uart_tx_data[7]
+*** Checking Net u_apb_uart_tx_data[6]
+*** Checking Net u_apb_uart_tx_data[5]
+*** Checking Net u_apb_uart_tx_data[4]
+*** Checking Net u_apb_uart_tx_data[3]
+*** Checking Net u_apb_uart_tx_data[2]
+*** Checking Net u_apb_uart_tx_data[1]
+*** Checking Net u_apb_uart_tx_data[0]
+*** Checking Net u_apb_uart_rx_data[7]
+*** Checking Net u_apb_uart_rx_data[6]
+*** Checking Net u_apb_uart_rx_data[5]
+*** Checking Net u_apb_uart_rx_data[4]
+*** Checking Net u_apb_uart_rx_data[3]
+*** Checking Net u_apb_uart_rx_data[2]
+*** Checking Net u_apb_uart_rx_data[1]
+*** Checking Net u_apb_uart_rx_data[0]
+*** Checking Net u_spi2apb_cmd_reg[7]
+*** Checking Net u_spi2apb_cmd_reg[6]
+*** Checking Net u_spi2apb_cmd_reg[5]
+*** Checking Net u_spi2apb_cmd_reg[4]
+*** Checking Net u_spi2apb_cmd_reg[3]
+*** Checking Net u_spi2apb_cmd_reg[2]
+*** Checking Net u_spi2apb_cmd_reg[1]
+*** Checking Net u_spi2apb_cmd_reg[0]
+*** Checking Net u_spi2apb_cs_n_sync[1]
+*** Checking Net u_spi2apb_cs_n_sync[0]
+*** Checking Net u_spi2apb_sclk_sync[2]
+*** Checking Net u_spi2apb_sclk_sync[1]
+*** Checking Net u_spi2apb_sclk_sync[0]
+*** Checking Net u_apb_uart_u_rx_tick_cnt[3]
+*** Checking Net u_apb_uart_u_rx_tick_cnt[2]
+*** Checking Net u_apb_uart_u_rx_tick_cnt[1]
+*** Checking Net u_apb_uart_u_rx_tick_cnt[0]
+*** Checking Net u_apb_uart_u_baud_cnt[12]
+*** Checking Net u_apb_uart_u_baud_cnt[11]
+*** Checking Net u_apb_uart_u_baud_cnt[10]
+*** Checking Net u_apb_uart_u_baud_cnt[9]
+*** Checking Net u_apb_uart_u_baud_cnt[8]
+*** Checking Net u_apb_uart_u_baud_cnt[7]
+*** Checking Net u_apb_uart_u_baud_cnt[6]
+*** Checking Net u_apb_uart_u_baud_cnt[5]
+*** Checking Net u_apb_uart_u_baud_cnt[4]
+*** Checking Net u_apb_uart_u_baud_cnt[3]
+*** Checking Net u_apb_uart_u_baud_cnt[2]
+*** Checking Net u_apb_uart_u_baud_cnt[1]
+*** Checking Net u_apb_uart_u_baud_cnt[0]
+*** Checking Net u_apb_uart_baud_div_frac[3]
+*** Checking Net u_apb_uart_baud_div_frac[2]
+*** Checking Net u_apb_uart_baud_div_frac[1]
+*** Checking Net u_apb_uart_baud_div_frac[0]
+*** Checking Net u_spi2apb_apb_state[1]
+*** Checking Net u_spi2apb_apb_state[0]
+*** Checking Net u_spi2apb_bit_cnt[5]
+*** Checking Net u_spi2apb_bit_cnt[4]
+*** Checking Net u_spi2apb_bit_cnt[3]
+*** Checking Net u_spi2apb_bit_cnt[2]
+*** Checking Net u_spi2apb_bit_cnt[1]
+*** Checking Net u_spi2apb_bit_cnt[0]
+*** Checking Net u_apb_uart_u_rx_shreg[7]
+*** Checking Net u_apb_uart_u_rx_shreg[6]
+*** Checking Net u_apb_uart_u_rx_shreg[5]
+*** Checking Net u_apb_uart_u_rx_shreg[4]
+*** Checking Net u_apb_uart_u_rx_shreg[3]
+*** Checking Net u_apb_uart_u_rx_shreg[2]
+*** Checking Net u_apb_uart_u_rx_shreg[1]
+*** Checking Net u_apb_uart_u_rx_shreg[0]
+*** Checking Net u_apb_uart_u_baud_acc[4]
+*** Checking Net u_apb_uart_u_baud_acc[3]
+*** Checking Net u_apb_uart_u_baud_acc[2]
+*** Checking Net u_apb_uart_u_baud_acc[1]
+*** Checking Net u_apb_uart_u_baud_acc[0]
+*** Checking Net u_apb_uart_u_rx_state[2]
+*** Checking Net u_apb_uart_u_rx_state[1]
+*** Checking Net u_apb_uart_u_rx_state[0]
+*** Checking Net u_apb_uart_u_tx_state[2]
+*** Checking Net u_apb_uart_u_tx_state[1]
+*** Checking Net u_apb_uart_u_tx_state[0]
+*** Checking Net u_apb_uart_cfg_data_bits[1]
+*** Checking Net u_apb_uart_cfg_data_bits[0]
+*** Checking Net u_apb_uart_soft_rst_cnt[1]
+*** Checking Net u_apb_uart_soft_rst_cnt[0]
+*** Checking Net u_apb_uart_u_rx_bit_idx[2]
+*** Checking Net u_apb_uart_u_rx_bit_idx[1]
+*** Checking Net u_apb_uart_u_rx_bit_idx[0]
+*** Checking Net u_apb_uart_u_tx_tick_cnt[3]
+*** Checking Net u_apb_uart_u_tx_tick_cnt[2]
+*** Checking Net u_apb_uart_u_tx_tick_cnt[1]
+*** Checking Net u_apb_uart_u_tx_tick_cnt[0]
+*** Checking Net u_apb_uart_u_tx_bit_idx[2]
+*** Checking Net u_apb_uart_u_tx_bit_idx[1]
+*** Checking Net u_apb_uart_u_tx_bit_idx[0]
+*** Checking Net n_0
+*** Checking Net n_1
+*** Checking Net n_2
+*** Checking Net n_3
+*** Checking Net n_4
+*** Checking Net n_5
+*** Checking Net n_6
+*** Checking Net n_7
+*** Checking Net n_8
+*** Checking Net n_9
+*** Checking Net n_20
+*** Checking Net n_21
+*** Checking Net n_22
+*** Checking Net n_23
+*** Checking Net n_24
+*** Checking Net n_25
+*** Checking Net n_27
+*** Checking Net n_28
+*** Checking Net n_29
+*** Checking Net n_30
+*** Checking Net n_31
+*** Checking Net n_32
+*** Checking Net n_33
+*** Checking Net n_34
+*** Checking Net n_35
+*** Checking Net n_36
+*** Checking Net n_37
+*** Checking Net n_38
+*** Checking Net n_39
+*** Checking Net n_40
+*** Checking Net n_41
+*** Checking Net n_43
+*** Checking Net n_44
+*** Checking Net n_45
+*** Checking Net n_46
+*** Checking Net n_47
+*** Checking Net n_48
+*** Checking Net n_49
+*** Checking Net n_50
+*** Checking Net n_51
+*** Checking Net n_54
+*** Checking Net n_55
+*** Checking Net n_56
+*** Checking Net n_57
+*** Checking Net n_59
+*** Checking Net n_60
+*** Checking Net n_61
+*** Checking Net n_62
+*** Checking Net n_63
+*** Checking Net n_64
+*** Checking Net n_65
+*** Checking Net n_66
+*** Checking Net n_67
+*** Checking Net n_68
+*** Checking Net n_69
+*** Checking Net n_70
+*** Checking Net n_71
+*** Checking Net n_72
+*** Checking Net n_73
+*** Checking Net n_74
+*** Checking Net n_75
+*** Checking Net n_76
+*** Checking Net n_77
+*** Checking Net n_78
+*** Checking Net n_79
+*** Checking Net n_80
+*** Checking Net n_81
+*** Checking Net n_82
+*** Checking Net n_83
+*** Checking Net n_84
+*** Checking Net n_85
+*** Checking Net n_86
+*** Checking Net n_87
+*** Checking Net n_88
+*** Checking Net n_89
+*** Checking Net n_90
+*** Checking Net n_91
+*** Checking Net n_92
+*** Checking Net n_93
+*** Checking Net n_94
+*** Checking Net n_95
+*** Checking Net n_96
+*** Checking Net n_97
+*** Checking Net n_98
+*** Checking Net n_99
+*** Checking Net n_100
+*** Checking Net n_101
+*** Checking Net n_102
+*** Checking Net n_103
+*** Checking Net n_104
+*** Checking Net n_105
+*** Checking Net n_106
+*** Checking Net n_107
+*** Checking Net n_108
+*** Checking Net n_109
+*** Checking Net n_110
+*** Checking Net n_111
+*** Checking Net n_112
+*** Checking Net n_113
+*** Checking Net n_114
+*** Checking Net n_116
+*** Checking Net n_117
+*** Checking Net n_118
+*** Checking Net n_119
+*** Checking Net n_120
+*** Checking Net n_121
+*** Checking Net n_122
+*** Checking Net n_123
+*** Checking Net n_124
+*** Checking Net n_125
+*** Checking Net n_126
+*** Checking Net n_127
+*** Checking Net n_128
+*** Checking Net n_129
+*** Checking Net n_130
+*** Checking Net n_131
+*** Checking Net n_132
+*** Checking Net n_133
+*** Checking Net n_134
+*** Checking Net n_135
+*** Checking Net n_136
+*** Checking Net n_137
+*** Checking Net n_138
+*** Checking Net n_139
+*** Checking Net n_140
+*** Checking Net n_141
+*** Checking Net n_142
+*** Checking Net n_143
+*** Checking Net n_144
+*** Checking Net n_145
+*** Checking Net n_146
+*** Checking Net n_147
+*** Checking Net n_148
+*** Checking Net n_149
+*** Checking Net n_150
+*** Checking Net n_151
+*** Checking Net n_152
+*** Checking Net n_153
+*** Checking Net n_154
+*** Checking Net n_155
+*** Checking Net n_156
+*** Checking Net n_157
+*** Checking Net n_158
+*** Checking Net n_159
+*** Checking Net n_160
+*** Checking Net n_161
+*** Checking Net n_162
+*** Checking Net n_163
+*** Checking Net n_164
+*** Checking Net n_165
+*** Checking Net n_167
+*** Checking Net n_168
+*** Checking Net n_169
+*** Checking Net n_170
+*** Checking Net n_171
+*** Checking Net n_172
+*** Checking Net n_173
+*** Checking Net n_174
+*** Checking Net n_175
+*** Checking Net n_177
+*** Checking Net n_178
+*** Checking Net n_180
+*** Checking Net n_181
+*** Checking Net n_182
+*** Checking Net n_183
+*** Checking Net n_184
+*** Checking Net n_185
+*** Checking Net n_186
+*** Checking Net n_187
+*** Checking Net n_188
+*** Checking Net n_189
+*** Checking Net n_190
+*** Checking Net n_191
+*** Checking Net n_192
+*** Checking Net n_193
+*** Checking Net n_194
+*** Checking Net n_195
+*** Checking Net n_196
+*** Checking Net n_197
+*** Checking Net n_198
+*** Checking Net n_199
+*** Checking Net n_200
+*** Checking Net n_201
+*** Checking Net n_202
+*** Checking Net n_203
+*** Checking Net n_204
+*** Checking Net n_205
+*** Checking Net n_206
+*** Checking Net n_207
+*** Checking Net n_208
+*** Checking Net n_209
+*** Checking Net n_210
+*** Checking Net n_211
+*** Checking Net n_212
+*** Checking Net n_213
+*** Checking Net n_214
+*** Checking Net n_215
+*** Checking Net n_216
+*** Checking Net n_217
+*** Checking Net n_218
+*** Checking Net n_219
+*** Checking Net n_220
+*** Checking Net n_221
+*** Checking Net n_222
+*** Checking Net n_223
+*** Checking Net n_224
+*** Checking Net n_225
+*** Checking Net n_226
+*** Checking Net n_227
+*** Checking Net n_228
+*** Checking Net n_229
+*** Checking Net n_230
+*** Checking Net n_231
+*** Checking Net n_232
+*** Checking Net n_233
+*** Checking Net n_234
+*** Checking Net n_235
+*** Checking Net n_236
+*** Checking Net n_237
+*** Checking Net n_238
+*** Checking Net n_239
+*** Checking Net n_240
+*** Checking Net n_242
+*** Checking Net n_243
+*** Checking Net n_244
+*** Checking Net n_245
+*** Checking Net n_246
+*** Checking Net n_247
+*** Checking Net n_248
+*** Checking Net n_249
+*** Checking Net n_250
+*** Checking Net n_251
+*** Checking Net n_252
+*** Checking Net n_254
+*** Checking Net n_255
+*** Checking Net n_256
+*** Checking Net n_257
+*** Checking Net n_258
+*** Checking Net n_259
+*** Checking Net n_260
+*** Checking Net n_261
+*** Checking Net n_262
+*** Checking Net n_263
+*** Checking Net n_264
+*** Checking Net n_265
+*** Checking Net n_266
+*** Checking Net n_267
+*** Checking Net n_268
+*** Checking Net n_269
+*** Checking Net n_270
+*** Checking Net n_272
+*** Checking Net n_273
+*** Checking Net n_274
+*** Checking Net n_275
+*** Checking Net n_277
+*** Checking Net n_278
+*** Checking Net n_279
+*** Checking Net n_280
+*** Checking Net n_281
+*** Checking Net n_282
+*** Checking Net n_283
+*** Checking Net n_284
+*** Checking Net n_285
+*** Checking Net n_286
+*** Checking Net n_287
+*** Checking Net n_288
+*** Checking Net n_289
+*** Checking Net n_290
+*** Checking Net n_291
+*** Checking Net n_292
+*** Checking Net n_293
+*** Checking Net n_294
+*** Checking Net n_295
+*** Checking Net n_296
+*** Checking Net n_298
+*** Checking Net n_299
+*** Checking Net n_300
+*** Checking Net n_301
+*** Checking Net n_302
+*** Checking Net n_303
+*** Checking Net n_304
+*** Checking Net n_305
+*** Checking Net n_307
+*** Checking Net n_309
+*** Checking Net n_311
+*** Checking Net n_312
+*** Checking Net n_313
+*** Checking Net n_314
+*** Checking Net n_315
+*** Checking Net n_316
+*** Checking Net n_317
+*** Checking Net n_318
+*** Checking Net n_319
+*** Checking Net n_320
+*** Checking Net n_321
+*** Checking Net n_322
+*** Checking Net n_323
+*** Checking Net n_324
+*** Checking Net n_325
+*** Checking Net n_326
+*** Checking Net n_327
+*** Checking Net n_328
+*** Checking Net n_329
+*** Checking Net n_330
+*** Checking Net n_331
+*** Checking Net n_332
+*** Checking Net n_333
+*** Checking Net n_334
+*** Checking Net n_335
+*** Checking Net n_336
+*** Checking Net n_337
+*** Checking Net n_338
+*** Checking Net n_339
+*** Checking Net n_340
+*** Checking Net n_341
+*** Checking Net n_342
+*** Checking Net n_343
+*** Checking Net n_344
+*** Checking Net n_345
+*** Checking Net n_346
+*** Checking Net n_347
+*** Checking Net n_348
+*** Checking Net n_349
+*** Checking Net n_350
+*** Checking Net n_352
+*** Checking Net n_353
+*** Checking Net n_354
+*** Checking Net n_355
+*** Checking Net n_356
+*** Checking Net n_357
+*** Checking Net n_358
+*** Checking Net n_359
+*** Checking Net n_360
+*** Checking Net n_361
+*** Checking Net n_362
+*** Checking Net n_363
+*** Checking Net n_364
+*** Checking Net n_365
+*** Checking Net n_366
+*** Checking Net n_367
+*** Checking Net n_368
+*** Checking Net n_369
+*** Checking Net n_370
+*** Checking Net n_371
+*** Checking Net n_372
+*** Checking Net n_373
+*** Checking Net n_374
+*** Checking Net n_375
+*** Checking Net n_376
+*** Checking Net n_377
+*** Checking Net n_378
+*** Checking Net n_379
+*** Checking Net n_380
+*** Checking Net n_381
+*** Checking Net n_382
+*** Checking Net n_383
+*** Checking Net n_384
+*** Checking Net n_385
+*** Checking Net n_386
+*** Checking Net n_387
+*** Checking Net n_388
+*** Checking Net n_389
+*** Checking Net n_390
+*** Checking Net n_392
+*** Checking Net n_393
+*** Checking Net n_394
+*** Checking Net n_395
+*** Checking Net n_396
+*** Checking Net n_397
+*** Checking Net n_398
+*** Checking Net n_399
+*** Checking Net n_400
+*** Checking Net n_401
+*** Checking Net n_402
+*** Checking Net n_403
+*** Checking Net n_404
+*** Checking Net n_405
+*** Checking Net n_406
+*** Checking Net n_407
+*** Checking Net n_408
+*** Checking Net n_409
+*** Checking Net n_410
+*** Checking Net n_411
+*** Checking Net n_412
+*** Checking Net n_413
+*** Checking Net n_414
+*** Checking Net n_415
+*** Checking Net n_416
+*** Checking Net n_417
+*** Checking Net n_418
+*** Checking Net n_419
+*** Checking Net n_420
+*** Checking Net n_421
+*** Checking Net n_422
+*** Checking Net n_423
+*** Checking Net n_424
+*** Checking Net n_425
+*** Checking Net n_426
+*** Checking Net n_427
+*** Checking Net n_428
+*** Checking Net n_429
+*** Checking Net n_430
+*** Checking Net n_431
+*** Checking Net n_432
+*** Checking Net n_433
+*** Checking Net n_434
+*** Checking Net n_435
+*** Checking Net n_436
+*** Checking Net n_437
+*** Checking Net n_438
+*** Checking Net n_439
+*** Checking Net n_440
+*** Checking Net n_441
+*** Checking Net n_442
+*** Checking Net n_443
+*** Checking Net n_444
+*** Checking Net n_445
+*** Checking Net n_446
+*** Checking Net n_448
+*** Checking Net n_449
+*** Checking Net n_450
+*** Checking Net n_451
+*** Checking Net n_453
+*** Checking Net n_457
+*** Checking Net n_458
+*** Checking Net n_459
+*** Checking Net n_460
+*** Checking Net n_461
+*** Checking Net n_462
+*** Checking Net n_463
+*** Checking Net n_464
+*** Checking Net n_465
+*** Checking Net n_466
+*** Checking Net n_467
+*** Checking Net n_468
+*** Checking Net n_469
+*** Checking Net n_470
+*** Checking Net n_471
+*** Checking Net n_472
+*** Checking Net n_474
+*** Checking Net n_476
+*** Checking Net n_477
+*** Checking Net n_480
+*** Checking Net n_481
+*** Checking Net n_482
+*** Checking Net n_483
+*** Checking Net n_484
+*** Checking Net n_485
+*** Checking Net n_486
+*** Checking Net n_487
+*** Checking Net n_488
+*** Checking Net n_489
+*** Checking Net n_490
+*** Checking Net n_491
+*** Checking Net n_492
+*** Checking Net n_493
+*** Checking Net n_495
+*** Checking Net n_496
+*** Checking Net n_497
+*** Checking Net n_498
+*** Checking Net n_499
+*** Checking Net n_500
+*** Checking Net n_502
+*** Checking Net n_503
+*** Checking Net n_504
+*** Checking Net n_505
+*** Checking Net n_506
+*** Checking Net n_507
+*** Checking Net n_508
+*** Checking Net n_509
+*** Checking Net n_510
+*** Checking Net n_511
+*** Checking Net n_512
+*** Checking Net n_513
+*** Checking Net n_514
+*** Checking Net n_515
+*** Checking Net n_516
+*** Checking Net n_517
+*** Checking Net n_518
+*** Checking Net n_519
+*** Checking Net n_520
+*** Checking Net n_521
+*** Checking Net n_522
+*** Checking Net n_523
+*** Checking Net n_524
+*** Checking Net n_525
+*** Checking Net n_526
+*** Checking Net n_527
+*** Checking Net n_528
+*** Checking Net n_529
+*** Checking Net n_530
+*** Checking Net n_531
+*** Checking Net n_532
+*** Checking Net n_534
+*** Checking Net n_535
+*** Checking Net n_536
+*** Checking Net n_537
+*** Checking Net n_538
+*** Checking Net n_539
+*** Checking Net n_540
+*** Checking Net n_541
+*** Checking Net n_542
+*** Checking Net n_545
+*** Checking Net n_546
+*** Checking Net n_547
+*** Checking Net n_548
+*** Checking Net n_549
+*** Checking Net n_550
+*** Checking Net n_551
+*** Checking Net n_552
+*** Checking Net n_553
+*** Checking Net n_554
+*** Checking Net n_555
+*** Checking Net n_556
+*** Checking Net n_557
+*** Checking Net n_558
+*** Checking Net n_559
+*** Checking Net n_560
+*** Checking Net n_561
+*** Checking Net n_562
+*** Checking Net n_563
+*** Checking Net n_564
+*** Checking Net n_565
+*** Checking Net n_566
+*** Checking Net n_567
+*** Checking Net n_568
+*** Checking Net n_569
+*** Checking Net n_570
+*** Checking Net n_571
+*** Checking Net n_572
+*** Checking Net n_573
+*** Checking Net n_574
+*** Checking Net n_575
+*** Checking Net n_576
+*** Checking Net n_577
+*** Checking Net n_578
+*** Checking Net n_580
+*** Checking Net n_581
+*** Checking Net n_582
+*** Checking Net n_584
+*** Checking Net n_585
+*** Checking Net n_586
+*** Checking Net n_587
+*** Checking Net n_588
+*** Checking Net n_589
+*** Checking Net n_590
+*** Checking Net n_591
+*** Checking Net n_592
+*** Checking Net n_593
+*** Checking Net n_594
+*** Checking Net n_595
+*** Checking Net n_596
+*** Checking Net n_597
+*** Checking Net n_598
+*** Checking Net n_599
+*** Checking Net n_600
+*** Checking Net n_601
+*** Checking Net n_602
+*** Checking Net n_603
+*** Checking Net n_604
+*** Checking Net n_605
+*** Checking Net n_606
+*** Checking Net n_607
+*** Checking Net n_608
+*** Checking Net n_609
+*** Checking Net n_610
+*** Checking Net n_611
+*** Checking Net n_612
+*** Checking Net n_613
+*** Checking Net n_614
+*** Checking Net n_615
+*** Checking Net n_616
+*** Checking Net n_617
+*** Checking Net n_618
+*** Checking Net n_620
+*** Checking Net n_621
+*** Checking Net n_623
+*** Checking Net n_624
+*** Checking Net n_627
+*** Checking Net n_628
+*** Checking Net n_629
+*** Checking Net n_630
+*** Checking Net n_632
+*** Checking Net n_633
+*** Checking Net n_634
+*** Checking Net n_636
+*** Checking Net n_637
+*** Checking Net n_638
+*** Checking Net n_639
+*** Checking Net n_640
+*** Checking Net n_641
+*** Checking Net n_642
+*** Checking Net n_643
+*** Checking Net n_644
+*** Checking Net n_645
+*** Checking Net n_646
+*** Checking Net n_647
+*** Checking Net n_648
+*** Checking Net n_649
+*** Checking Net n_650
+*** Checking Net n_653
+*** Checking Net n_654
+*** Checking Net n_655
+*** Checking Net n_656
+*** Checking Net n_657
+*** Checking Net n_658
+*** Checking Net n_659
+*** Checking Net n_720
+*** Checking Net n_721
+*** Checking Net n_722
+*** Checking Net n_723
+*** Checking Net n_724
+*** Checking Net n_726
+*** Checking Net n_728
+*** Checking Net n_729
+*** Checking Net n_731
+*** Checking Net n_732
+*** Checking Net n_733
+*** Checking Net n_734
+*** Checking Net n_735
+*** Checking Net n_736
+*** Checking Net psel
+*** Checking Net rc_gclk
+*** Checking Net rc_gclk_3256
+*** Checking Net rc_gclk_3259
+*** Checking Net rc_gclk_3262
+*** Checking Net rc_gclk_3265
+*** Checking Net rc_gclk_3268
+*** Checking Net u_apb_uart_cfg_parity_en
+*** Checking Net u_apb_uart_cfg_parity_type
+*** Checking Net u_apb_uart_cfg_rx_dis
+*** Checking Net u_apb_uart_cfg_stop_bits
+*** Checking Net u_apb_uart_cfg_tx_dis
+*** Checking Net u_apb_uart_frame_err
+*** Checking Net u_apb_uart_ier_err
+*** Checking Net u_apb_uart_ier_rx_done
+*** Checking Net u_apb_uart_ier_tx_done
+*** Checking Net u_apb_uart_overrun
+*** Checking Net u_apb_uart_rx_busy
+*** Checking Net u_apb_uart_rx_read_clr
+*** Checking Net u_apb_uart_tick
+*** Checking Net u_apb_uart_u_baud_n_40
+*** Checking Net u_apb_uart_u_baud_n_72
+*** Checking Net u_apb_uart_u_baud_n_435
+*** Checking Net u_apb_uart_u_baud_rc_gclk
+*** Checking Net u_apb_uart_u_rx_frame_err_detected
+*** Checking Net u_apb_uart_u_rx_n_2183
+*** Checking Net u_apb_uart_u_rx_n_2185
+*** Checking Net u_apb_uart_u_rx_n_2188
+*** Checking Net u_apb_uart_u_rx_n_2318
+*** Checking Net u_apb_uart_u_rx_n_2328
+*** Checking Net u_apb_uart_u_rx_n_2329
+*** Checking Net u_apb_uart_u_rx_n_2330
+*** Checking Net u_apb_uart_u_rx_n_2340
+*** Checking Net u_apb_uart_u_rx_n_2346
+*** Checking Net u_apb_uart_u_rx_n_2347
+*** Checking Net u_apb_uart_u_rx_n_2348
+*** Checking Net u_apb_uart_u_rx_n_2368
+*** Checking Net u_apb_uart_u_rx_n_2369
+*** Checking Net u_apb_uart_u_rx_par_calc
+*** Checking Net u_apb_uart_u_rx_par_err_detected
+*** Checking Net u_apb_uart_u_rx_rc_gclk
+*** Checking Net u_apb_uart_u_rx_rc_gclk_2187
+*** Checking Net u_apb_uart_u_rx_rc_gclk_2190
+*** Checking Net u_apb_uart_u_rx_rst_hold
+*** Checking Net u_apb_uart_u_rx_rx_idle_seen
+*** Checking Net u_apb_uart_u_rx_rx_meta
+*** Checking Net u_apb_uart_u_rx_rx_sync
+*** Checking Net u_apb_uart_u_tx_cts_meta
+*** Checking Net u_apb_uart_u_tx_cts_sync
+*** Checking Net u_apb_uart_u_tx_n_267
+*** Checking Net u_apb_uart_u_tx_n_1135
+*** Checking Net u_apb_uart_u_tx_n_1282
+*** Checking Net u_apb_uart_u_tx_par_bit
+*** Checking Net u_apb_uart_u_tx_rc_gclk
+*** Checking Net u_spi2apb_apb_err
+*** Checking Net u_spi2apb_cmd_err
+*** Checking Net u_spi2apb_miso_reg
+*** Checking Net u_spi2apb_n_249
+*** Checking Net u_spi2apb_n_428
+*** Checking Net u_spi2apb_n_459
+*** Checking Net RC_CG_HIER_INST0/test
+*** Checking Net RC_CG_HIER_INST0/TIE_LTIE_LONET
+*** Checking Net RC_CG_HIER_INST1/test
+*** Checking Net RC_CG_HIER_INST1/TIE_LTIE_LONET
+*** Checking Net RC_CG_HIER_INST2/test
+*** Checking Net RC_CG_HIER_INST2/TIE_LTIE_LONET
+*** Checking Net RC_CG_HIER_INST3/test
+*** Checking Net RC_CG_HIER_INST3/TIE_LTIE_LONET
+*** Checking Net RC_CG_HIER_INST4/test
+*** Checking Net RC_CG_HIER_INST4/TIE_LTIE_LONET
+*** Checking Net RC_CG_HIER_INST4/FE_OFN41_n_646
+*** Checking Net RC_CG_HIER_INST5/test
+*** Checking Net RC_CG_HIER_INST5/TIE_LTIE_LONET
+*** Checking Net u_apb_uart_u_baud_RC_CG_HIER_INST6/test
+*** Checking Net u_apb_uart_u_baud_RC_CG_HIER_INST6/TIE_LTIE_LONET
+*** Checking Net u_apb_uart_u_rx_RC_CG_HIER_INST7/test
+*** Checking Net u_apb_uart_u_rx_RC_CG_HIER_INST7/TIE_LTIE_LONET
+*** Checking Net u_apb_uart_u_rx_RC_CG_HIER_INST8/test
+*** Checking Net u_apb_uart_u_rx_RC_CG_HIER_INST8/TIE_LTIE_LONET
+*** Checking Net u_apb_uart_u_rx_RC_CG_HIER_INST9/test
+*** Checking Net u_apb_uart_u_rx_RC_CG_HIER_INST9/TIE_LTIE_LONET
+*** Checking Net u_apb_uart_u_tx_RC_CG_HIER_INST10/test
+*** Checking Net u_apb_uart_u_tx_RC_CG_HIER_INST10/TIE_LTIE_LONET
+
+Begin Summary 
+  Found no problems or warnings.
+End Summary
+
+End Time: Fri Dec 18 14:11:59 2026
+Time Elapsed: 0:00:00.0
+
+******** End: VERIFY CONNECTIVITY ********
+  Verification Complete : 0 Viols.  0 Wrngs.
+  (CPU Time: 0:00:00.1  MEM: 0.000M)
+
+@@file 4: reset_power_activity
+** WARN:  (VOLTUS_POWR-1609):   Clock 'default' cannot be set to negative frequency '-1'. Ignoring this assignment.
+
+@@file 5: read_activity_file -format vcd -scope tb_spi2apb_uart/dut ../sim/hd_c2_tt1x1_m5.vcd
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: top_spi2apb_uart
+# Design Mode: 130nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: top_spi2apb_uart
+# Design Mode: 130nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: top_spi2apb_uart
+# Design Mode: 130nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: top_spi2apb_uart
+# Design Mode: 130nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+clk(25MHz) CK: assigning clock clk to net clk
+Parsing VCD file ../sim/hd_c2_tt1x1_m5.vcd
+
+Starting Reading VCD variables
+2026-Dec-18 14:11:59 (2026-Dec-18 07:11:59 GMT)
+2026-Dec-18 14:11:59 (2026-Dec-18 07:11:59 GMT): 10%
+2026-Dec-18 14:11:59 (2026-Dec-18 07:11:59 GMT): 20%
+2026-Dec-18 14:11:59 (2026-Dec-18 07:11:59 GMT): 30%
+2026-Dec-18 14:11:59 (2026-Dec-18 07:11:59 GMT): 40%
+2026-Dec-18 14:11:59 (2026-Dec-18 07:11:59 GMT): 50%
+2026-Dec-18 14:11:59 (2026-Dec-18 07:11:59 GMT): 60%
+2026-Dec-18 14:11:59 (2026-Dec-18 07:11:59 GMT): 70%
+2026-Dec-18 14:11:59 (2026-Dec-18 07:11:59 GMT): 80%
+2026-Dec-18 14:11:59 (2026-Dec-18 07:11:59 GMT): 90%
+
+Finished Reading VCD variables
+2026-Dec-18 14:12:00 (2026-Dec-18 07:12:00 GMT)
+   With this vcd command,  2040316 value changes and 0.00320618 second
+simulation time were counted for power consumption calculation.
+
+  Filename (activity)                    : ../sim/hd_c2_tt1x1_m5.vcd
+  Names in file that matched to design   : 4042/5547
+  Annotation coverage for this file
+   (Unique nets matched/Total nets)       : 919/919 = 100%
+
+  1505 nets were found in the VCD file(s) but were not in
+  the design.  These nets are not reported because
+  'set_power_analysis_mode' -report_missing_nets' is set to false
+(default).
+
+  Total annotation coverage for all files of type VCD: 919/919 = 100%
+  Percent of VCD annotated nets with zero toggles: 155/919 = 16.8662%
+
+'read_activity_file' finished successfully.
+@@file 6: propagate_activity
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 0 
+AAE_INFO: resetNetProps viewIdx 1 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: top_spi2apb_uart
+# Design Mode: 130nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+#create default rule from bind_ndr_rule rule=0x7f9ac189e320 0x7f9aace58ff0
+#num needed restored net=0
+#need_extraction net=0 (total=949)
+#Extract in post route mode
+#Finish check_net_pin_list step Enter extract_rc_in_nr_cmd
+#Fast data preparation for tQuantus.
+#Start routing data preparation on Fri Dec 18 14:12:01 2026
+#
+#WARNING (NRDB-2040) Rule LEF_DEFAULT doesn't specify any vias that satisfy all of the area rules for layer met3 
+# li1          V   Track-Pitch = 0.4600    Line-2-Via Pitch = 0.3400
+# met1         H   Track-Pitch = 0.3400    Line-2-Via Pitch = 0.3250
+# met2         V   Track-Pitch = 0.4600    Line-2-Via Pitch = 0.3400
+# met3         H   Track-Pitch = 0.6100    Line-2-Via Pitch = 0.6100
+# met4         V   Track-Pitch = 0.6900    Line-2-Via Pitch = 0.6150
+# met5         H   Track-Pitch = 3.6600    Line-2-Via Pitch = 3.2000
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=20 tracks, using layer met1's pitch = 0.3400.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1249.42 (MB), peak = 1743.89 (MB)
+#Start routing data preparation on Fri Dec 18 14:12:01 2026
+#
+#Minimum voltage of a net in the design = 0.000.
+#Maximum voltage of a net in the design = 1.950.
+#Voltage range [0.000 - 1.950] has 947 nets.
+#Voltage range [0.000 - 0.000] has 1 net.
+#Voltage range [1.600 - 1.950] has 1 net.
+#Build and mark too close pins for the same net.
+#Bottom routing layer index=1(li1), bottom routing layer for shielding=1(li1), bottom shield layer=1(li1)
+#shield_bottom_stripe_layer=1(li1), shield_top_stripe_layer=3(met2)
+#pin_access_rlayer=2(met1)
+#shield_top_dpt_rlayer=-1 top_rlayer=3 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+#enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=20 tracks, using layer met1's pitch = 0.3400.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1257.31 (MB), peak = 1743.89 (MB)
+#
+#Start tQuantus RC extraction...
+#Start building rc corner(s)...
+#Number of RC Corner = 3
+#Corner rc_typ /PDK/sky130qrc.tch 25.000000 (real) 
+#Corner rc_rcworst /PDK/sky130qrc.tch 100.000000 (real) 
+#Corner rc_rcbest /PDK/sky130qrc.tch -40.000000 (real) 
+#(i=6, n=6 1000)
+#li1 -> li1 (1)
+#met1 -> met1 (2)
+#met2 -> met2 (3)
+#met3 -> met3 (4)
+#met4 -> met4 (5)
+#met5 -> met5 (6)
+#SADV-On
+# Corner(s) : 
+#rc_typ [25.00] 
+#rc_rcworst [100.00] 
+#rc_rcbest [-40.00]
+# Corner id: 0
+# Layout Scale: 1.000000
+# Has Metal Fill model: yes
+# Temperature was set
+# Temperature : 25.000000
+# Ref. Temp   : 30.000000
+# Corner id: 1
+# Layout Scale: 1.000000
+# Has Metal Fill model: yes
+# Temperature was set
+# Temperature : 100.000000
+# Ref. Temp   : 30.000000
+# Corner id: 2
+# Layout Scale: 1.000000
+# Has Metal Fill model: yes
+# Temperature was set
+# Temperature : -40.000000
+# Ref. Temp   : 30.000000
+#SADV-Off
+#
+#layer[6] tech width 1600 != ict width 800.0
+#total pattern=56 [18, 147]
+#Reading previously stored rc_model file ( /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/libs/misc/rc_model.bin ) ...
+#found CAPMODEL /PDK/sky130qrc.tch
+#found RESMODEL /PDK/sky130qrc.tch 25.000000 
+#found RESMODEL /PDK/sky130qrc.tch 100.000000 
+#found RESMODEL /PDK/sky130qrc.tch -40.000000 
+#number model r/c [3,1] [18,147] read
+#0 rcmodel(s) requires rebuild
+#Build RC corners: cpu time = 00:00:01, elapsed time = 00:00:01, memory = 1265.09 (MB), peak = 1743.89 (MB)
+#Start building rc corner(s)...
+#Number of RC Corner = 3
+#Corner rc_typ /PDK/sky130qrc.tch 25.000000 (real) 
+#Corner rc_rcworst /PDK/sky130qrc.tch 100.000000 (real) 
+#Corner rc_rcbest /PDK/sky130qrc.tch -40.000000 (real) 
+#(i=6, n=6 1000)
+#li1 -> li1 (1)
+#met1 -> met1 (2)
+#met2 -> met2 (3)
+#met3 -> met3 (4)
+#met4 -> met4 (5)
+#met5 -> met5 (6)
+#SADV-On
+# Corner(s) : 
+#rc_typ [25.00] 
+#rc_rcworst [100.00] 
+#rc_rcbest [-40.00]
+# Corner id: 0
+# Layout Scale: 1.000000
+# Has Metal Fill model: yes
+# Temperature was set
+# Temperature : 25.000000
+# Ref. Temp   : 30.000000
+# Corner id: 1
+# Layout Scale: 1.000000
+# Has Metal Fill model: yes
+# Temperature was set
+# Temperature : 100.000000
+# Ref. Temp   : 30.000000
+# Corner id: 2
+# Layout Scale: 1.000000
+# Has Metal Fill model: yes
+# Temperature was set
+# Temperature : -40.000000
+# Ref. Temp   : 30.000000
+#SADV-Off
+#
+#layer[6] tech width 1600 != ict width 800.0
+#total pattern=56 [18, 147]
+#Reading previously stored rc_model file ( /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/libs/misc/rc_model.bin ) ...
+#found CAPMODEL /PDK/sky130qrc.tch
+#found RESMODEL /PDK/sky130qrc.tch 25.000000 
+#found RESMODEL /PDK/sky130qrc.tch 100.000000 
+#found RESMODEL /PDK/sky130qrc.tch -40.000000 
+#number model r/c [3,1] [18,147] read
+#0 rcmodel(s) requires rebuild
+#Build RC corners: cpu time = 00:00:01, elapsed time = 00:00:01, memory = 1267.13 (MB), peak = 1743.89 (MB)
+#Finish check_net_pin_list step Enter extract
+#Start init net ripin tree building
+#Finish init net ripin tree building
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 0.00 (MB)
+#Total memory = 1267.14 (MB)
+#Peak memory = 1743.89 (MB)
+#begin processing metal fill model file
+#end processing metal fill model file
+#Length limit = 200 pitches
+#opt mode = 2
+#Finish check_net_pin_list step Fix net pin list
+#Start generate extraction boxes.
+#
+#Extract using 30 x 30 Hboxes
+#2x2 initial hboxes
+#Use area based hbox pruning.
+#0/0 hboxes pruned.
+#Complete generating extraction boxes.
+#Extract 1 hboxes with single thread on machine with  1.50GHz 512KB Cache 48CPU...
+#Process 0 special clock nets for rc extraction
+#Total 907 nets were built. 1 nodes added to break long wires. 0 net(s) have incomplete routes.
+#Run Statistics for Extraction:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =    24.46 (MB), total memory =  1291.93 (MB), peak memory =  1743.89 (MB)
+#Register nets and terms for rcdb /tmp/innovus_temp_14236_edabk_viethung_k67_bXLULB/nr14236_nl7nYZ.rcdb.d
+#Finish registering nets and terms for rcdb.
+#Simplify RC tree: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1290.11 (MB), peak = 1743.89 (MB)
+#RC Statistics: 4329 Res, 2151 Ground Cap, 744 XCap (Edge to Edge)
+#RC V/H edge ratio: 0.30, Avg V/H Edge Length: 1823.34 (2247), Avg L-Edge Length: 6987.66 (1390)
+#Nets and terms are pre-registered for rcdb /tmp/innovus_temp_14236_edabk_viethung_k67_bXLULB/nr14236_nl7nYZ.rcdb.d.
+#Start writing RC data.
+#Finish writing RC data
+#Finish writing rcdb with 5272 nodes, 4365 edges, and 1624 xcaps
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1286.92 (MB), peak = 1743.89 (MB)
+Restoring parasitic data from file '/tmp/innovus_temp_14236_edabk_viethung_k67_bXLULB/nr14236_nl7nYZ.rcdb.d' ...
+Reading RCDB with compressed RC data.
+Reading RCDB with compressed RC data.
+Begin read_parasitics... (cpu: 0:00:00.0 real: 0:00:00.0 mem: 1643.543M)
+Following multi-corner parasitics specified:
+	/tmp/innovus_temp_14236_edabk_viethung_k67_bXLULB/nr14236_nl7nYZ.rcdb.d (rcdb)
+Reading RCDB with compressed RC data.
+		Cell top_spi2apb_uart has rcdb /tmp/innovus_temp_14236_edabk_viethung_k67_bXLULB/nr14236_nl7nYZ.rcdb.d specified
+Cell top_spi2apb_uart, hinst 
+Reading RCDB with compressed RC data.
+Done read_parasitics... (cpu: 0:00:00.6 real: 0:00:01.0 mem: 1643.543M)
+#
+#Restore RCDB.
+#
+#Complete tQuantus RC extraction.
+#Cpu time = 00:00:02
+#Elapsed time = 00:00:04
+#Increased memory = 30.32 (MB)
+#Total memory = 1287.64 (MB)
+#Peak memory = 1743.89 (MB)
+#
+#1 inserted nodes are removed
+#Restored 0 tie nets, 0 tie snets, 0 partial nets
+#Start Inst Signature in MT(0)
+#Start Net Signature in MT(28546457)
+#Calculate SNet Signature in MT (77629515)
+#Run time and memory report for RC extraction:
+#RC extraction running on  1.50GHz 512KB Cache 48CPU.
+#Run Statistics for snet signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.01 (MB), total memory =  1290.44 (MB), peak memory =  1743.89 (MB)
+#Run Statistics for Net Final Signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  1290.43 (MB), peak memory =  1743.89 (MB)
+#Run Statistics for Net launch:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.01 (MB), total memory =  1290.43 (MB), peak memory =  1743.89 (MB)
+#Run Statistics for Net init_dbsNet_slist:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  1290.41 (MB), peak memory =  1743.89 (MB)
+#Run Statistics for net signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.02 (MB), total memory =  1290.43 (MB), peak memory =  1743.89 (MB)
+#Run Statistics for inst signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =    -0.06 (MB), total memory =  1290.41 (MB), peak memory =  1743.89 (MB)
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=1682.76)
+Reading RCDB with compressed RC data.
+Total number of fetched objects 946
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 949,  100.0 percent of the nets selected for SI analysis
+Total number of fetched objects 946
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 949,  100.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=1811.84 CPU=0:00:00.7 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=1775.23 CPU=0:00:00.9 REAL=0:00:01.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1799.2M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1799.2M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=1744.44)
+Glitch Analysis: View view_ss_rcworst -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View view_ss_rcworst -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 946
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 949,  4.6 percent of the nets selected for SI analysis
+Glitch Analysis: View view_tt -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View view_tt -- Total Number of Nets Analyzed = 946. 
+Total number of fetched objects 946
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 949,  4.6 percent of the nets selected for SI analysis
+End delay calculation. (MEM=1791.61 CPU=0:00:00.1 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1791.61 CPU=0:00:00.1 REAL=0:00:00.0)
+
+Power Net Detected:
+        Voltage	    Name
+             0V	    VGND
+           1.8V	    VPWR
+CK: assigning clock clk to net clk
+
+Starting Levelizing
+2026-Dec-18 14:12:06 (2026-Dec-18 07:12:06 GMT)
+2026-Dec-18 14:12:06 (2026-Dec-18 07:12:06 GMT): 10%
+2026-Dec-18 14:12:06 (2026-Dec-18 07:12:06 GMT): 20%
+2026-Dec-18 14:12:06 (2026-Dec-18 07:12:06 GMT): 30%
+2026-Dec-18 14:12:06 (2026-Dec-18 07:12:06 GMT): 40%
+2026-Dec-18 14:12:06 (2026-Dec-18 07:12:06 GMT): 50%
+2026-Dec-18 14:12:06 (2026-Dec-18 07:12:06 GMT): 60%
+2026-Dec-18 14:12:06 (2026-Dec-18 07:12:06 GMT): 70%
+2026-Dec-18 14:12:06 (2026-Dec-18 07:12:06 GMT): 80%
+2026-Dec-18 14:12:06 (2026-Dec-18 07:12:06 GMT): 90%
+
+Finished Levelizing
+2026-Dec-18 14:12:06 (2026-Dec-18 07:12:06 GMT)
+
+Starting Activity Propagation
+2026-Dec-18 14:12:06 (2026-Dec-18 07:12:06 GMT)
+
+Finished Activity Propagation
+2026-Dec-18 14:12:06 (2026-Dec-18 07:12:06 GMT)
+
+Activity annotation summary:
+        Primary Inputs : 19/19 = 100%
+          Flop outputs : 199/199 = 100%
+  Memory/Macro outputs : 0/0 = 0%
+      Tristate outputs : 0/0 = 0%
+            Total Nets : 919/919 = 100%
+
+@@file 7: set_analysis_view -setup {view_ss_rcworst view_tt} -hold {view_ff_rcbest}
+**WARN: (IMPCTE-104):	The constraint mode of this inactive view 'view_ss_cworst' has been modified and may need to be reanalyzed to ensure proper timing results. To reanalyze timing for this view make the view active using 'set_analysis_view' and run timing analysis.
+Type 'man IMPCTE-104' for more detail.
+**WARN: (IMPCTE-104):	The constraint mode of this inactive view 'view_ff_cbest' has been modified and may need to be reanalyzed to ensure proper timing results. To reanalyze timing for this view make the view active using 'set_analysis_view' and run timing analysis.
+Type 'man IMPCTE-104' for more detail.
+Extraction setup Started 
+Initializing multi-corner RC extraction with 3 active RC Corners ...
+Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For post_route extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+Completed (cpu: 0:00:00.0 real: 0:00:00.0)
+Set Shrink Factor to 1.00000
+Summary of Active RC-Corners : 
+ 
+ Analysis View: view_ss_rcworst
+    RC-Corner Name        : rc_rcworst
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 100 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1.15
+    RC-Corner PreRoute Cap Factor         : 1.15
+    RC-Corner PostRoute Res Factor        : 1 {1.15 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1.15 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1.15 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1.15	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1.15	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1.15 1 1} 	[Derived from postRoute_cap (effortLevel medium)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1.15 1 1} 	[Derived from postRoute_res (effortLevel medium)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1.15 1 1} 	[Derived from postRoute_xcap (effortLevel medium)]
+    RC-Corner Technology file: '/home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/libs/mmmc/rc_typ/sky130qrc.tch'
+ 
+ Analysis View: view_tt
+    RC-Corner Name        : rc_typ
+    RC-Corner Index       : 1
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel medium)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel medium)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 	[Derived from postRoute_xcap (effortLevel medium)]
+    RC-Corner Technology file: '/home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/libs/mmmc/rc_typ/sky130qrc.tch'
+ 
+ Analysis View: view_ff_rcbest
+    RC-Corner Name        : rc_rcbest
+    RC-Corner Index       : 2
+    RC-Corner Temperature : -40 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 0.85
+    RC-Corner PreRoute Cap Factor         : 0.85
+    RC-Corner PostRoute Res Factor        : 1 {0.85 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {0.85 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {0.85 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 0.85	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 0.85	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {0.85 1 1} 	[Derived from postRoute_cap (effortLevel medium)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {0.85 1 1} 	[Derived from postRoute_res (effortLevel medium)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {0.85 1 1} 	[Derived from postRoute_xcap (effortLevel medium)]
+    RC-Corner Technology file: '/home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5/dbs/top_spi2apb_uart_hd_c2_tt1x1_m5/libs/mmmc/rc_typ/sky130qrc.tch'
+set_analysis_view/update_rc_corner called to change MMMC setup. RC Corner setup information has remained the same. Therefore, parasitic data in the tool brought as per the previous MMMC setup is being maintained.
+Reading timing constraints file '/tmp/innovus_temp_14236_edabk_viethung_k67_bXLULB/.mmmcjR0NM5/modes/cm_func/cm_func.sdc' ...
+Current (total cpu=0:00:35.3, real=0:00:41.0, peak res=1743.9M, current mem=1258.9M)
+top_spi2apb_uart
+INFO (CTE): Constraints read successfully.
+Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1274.2M, current mem=1274.2M)
+Current (total cpu=0:00:35.3, real=0:00:41.0, peak res=1743.9M, current mem=1274.2M)
+Reading latency file '/tmp/innovus_temp_14236_edabk_viethung_k67_bXLULB/.mmmcjR0NM5/views/view_ss_rcworst/latency.sdc' ...
+Reading latency file '/tmp/innovus_temp_14236_edabk_viethung_k67_bXLULB/.mmmcjR0NM5/views/view_tt/latency.sdc' ...
+Reading latency file '/tmp/innovus_temp_14236_edabk_viethung_k67_bXLULB/.mmmcjR0NM5/views/view_ff_rcbest/latency.sdc' ...
+Total number of combinational cells: 319
+Total number of sequential cells: 68
+Total number of tristate cells: 13
+Total number of level shifter cells: 7
+Total number of power gating cells: 0
+Total number of isolation cells: 11
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 10
+List of usable buffers: sky130_fd_sc_hd__buf_1 sky130_fd_sc_hd__buf_12 sky130_fd_sc_hd__buf_16 sky130_fd_sc_hd__buf_2 sky130_fd_sc_hd__buf_4 sky130_fd_sc_hd__buf_6 sky130_fd_sc_hd__buf_8 sky130_fd_sc_hd__clkbuf_1 sky130_fd_sc_hd__clkbuf_16 sky130_fd_sc_hd__clkbuf_2 sky130_fd_sc_hd__clkbuf_4 sky130_fd_sc_hd__clkbuf_8 sky130_fd_sc_hd__probe_p_8
+Total number of usable buffers: 13
+List of unusable buffers: sky130_fd_sc_hd__dlymetal6s2s_1 sky130_fd_sc_hd__probec_p_8
+Total number of unusable buffers: 2
+List of usable inverters: sky130_fd_sc_hd__bufinv_16 sky130_fd_sc_hd__clkinv_1 sky130_fd_sc_hd__bufinv_8 sky130_fd_sc_hd__clkinv_16 sky130_fd_sc_hd__clkinv_2 sky130_fd_sc_hd__clkinv_4 sky130_fd_sc_hd__clkinv_8 sky130_fd_sc_hd__inv_1 sky130_fd_sc_hd__clkinvlp_2 sky130_fd_sc_hd__clkinvlp_4 sky130_fd_sc_hd__inv_12 sky130_fd_sc_hd__inv_16 sky130_fd_sc_hd__inv_2 sky130_fd_sc_hd__inv_4 sky130_fd_sc_hd__inv_6 sky130_fd_sc_hd__inv_8
+Total number of usable inverters: 16
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: sky130_fd_sc_hd__bufbuf_16 sky130_fd_sc_hd__bufbuf_8
+Total number of identified usable delay cells: 2
+List of identified unusable delay cells: sky130_fd_sc_hd__clkdlybuf4s15_1 sky130_fd_sc_hd__clkdlybuf4s15_2 sky130_fd_sc_hd__clkdlybuf4s18_1 sky130_fd_sc_hd__clkdlybuf4s18_2 sky130_fd_sc_hd__clkdlybuf4s25_1 sky130_fd_sc_hd__clkdlybuf4s50_1 sky130_fd_sc_hd__clkdlybuf4s25_2 sky130_fd_sc_hd__clkdlybuf4s50_2 sky130_fd_sc_hd__dlygate4sd2_1 sky130_fd_sc_hd__dlygate4sd1_1 sky130_fd_sc_hd__dlygate4sd3_1 sky130_fd_sc_hd__dlymetal6s6s_1 sky130_fd_sc_hd__dlymetal6s4s_1
+Total number of identified unusable delay cells: 13
+@@file 8: report_power -view view_tt         -out_file reports/power_vcd_tt.rpt
+env CDS_WORKAREA is set to /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5
+             0V	    VGND
+           1.8V	    VPWR
+Using Power View: view_tt.
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE DB initialization (MEM=1655.76 CPU=0:00:00.0 REAL=0:00:00.0) 
+AAE_INFO: resetNetProps viewIdx 0 
+AAE_INFO: resetNetProps viewIdx 1 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: top_spi2apb_uart
+# Design Mode: 130nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=1741.71)
+Reading RCDB with compressed RC data.
+Total number of fetched objects 946
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 949,  100.0 percent of the nets selected for SI analysis
+Total number of fetched objects 946
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 949,  100.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=1816.48 CPU=0:00:00.6 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=1779.86 CPU=0:00:00.8 REAL=0:00:01.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1803.9M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1803.9M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=1740.07)
+Glitch Analysis: View view_ss_rcworst -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View view_ss_rcworst -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 946
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 949,  4.6 percent of the nets selected for SI analysis
+Glitch Analysis: View view_tt -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View view_tt -- Total Number of Nets Analyzed = 946. 
+Total number of fetched objects 946
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 949,  4.6 percent of the nets selected for SI analysis
+End delay calculation. (MEM=1792.25 CPU=0:00:00.1 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1792.25 CPU=0:00:00.1 REAL=0:00:00.0)
+Load RC corner of view view_tt
+
+Begin Power Analysis
+
+             0V	    VGND
+           1.8V	    VPWR
+
+Begin Processing Timing Library for Power Calculation
+
+Ended Processing Timing Library for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1373.38MB/3204.37MB/1373.43MB)
+
+
+
+Begin Processing Power Net/Grid for Power Calculation
+
+Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1373.44MB/3204.37MB/1373.45MB)
+
+Begin Processing Timing Window Data for Power Calculation
+
+clk(25MHz) CK: assigning clock clk to net clk
+Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1373.45MB/3204.37MB/1373.45MB)
+
+Begin Processing User Attributes
+
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1373.46MB/3204.37MB/1373.46MB)
+
+Begin Processing Signal Activity
+
+
+Starting Levelizing
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT)
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 10%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 20%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 30%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 40%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 50%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 60%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 70%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 80%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 90%
+
+Finished Levelizing
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT)
+
+Starting Activity Propagation
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT)
+
+Finished Activity Propagation
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT)
+
+Activity annotation summary:
+        Primary Inputs : 19/19 = 100%
+          Flop outputs : 199/199 = 100%
+  Memory/Macro outputs : 0/0 = 0%
+      Tristate outputs : 0/0 = 0%
+            Total Nets : 919/919 = 100%
+
+Ended Processing Signal Activity: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1373.47MB/3204.37MB/1373.47MB)
+
+Begin Power Computation
+
+      ----------------------------------------------------------
+      # of cell(s) missing both power/leakage table: 0
+      # of cell(s) missing power table: 1
+      # of cell(s) missing leakage table: 0
+      ----------------------------------------------------------
+CellName                                  Missing Table(s)
+sky130_fd_sc_hd__conb_1                   internal power, 
+
+
+
+Starting Calculating power
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT)
+ ... Calculating switching power
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 10%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 20%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 30%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 40%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 50%
+ ... Calculating internal and leakage power
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 60%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 70%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 80%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 90%
+
+Finished Calculating power
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT)
+      # of MSMV cell(s) missing power_level: 0
+Ended Power Computation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1374.66MB/3212.38MB/1374.66MB)
+
+Begin Processing User Attributes
+
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1374.66MB/3212.38MB/1374.73MB)
+
+Ended Power Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1374.73MB/3212.38MB/1374.73MB)
+
+Begin Boundary Leakage Calculation
+Ended Boundary Leakage Calculation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=1374.74MB/3212.38MB/1374.74MB)
+Begin Static Power Report Generation
+*
+
+
+
+Total Power
+-----------------------------------------------------------------------------------------
+Total Internal Power:        0.08225136 	   77.4633%
+Total Switching Power:       0.02392617 	   22.5334%
+Total Leakage Power:         0.00000351 	    0.0033%
+Total Power:                 0.10618103
+-----------------------------------------------------------------------------------------
+** INFO:  (VOLTUS_POWR-3465): There are 0 decaps and 0 fillers in the design
+
+Ended Static Power Report Generation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=1375.09MB/3212.38MB/1375.14MB)
+
+
+Output file is reports/power_vcd_tt.rpt
+@@file 9: report_power -view view_ss_rcworst -out_file reports/power_vcd_ss.rpt
+env CDS_WORKAREA is set to /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5
+             0V	    VGND
+           1.6V	    VPWR
+Using Power View: view_ss_rcworst.
+Load RC corner of view view_ss_rcworst
+
+Begin Power Analysis
+
+             0V	    VGND
+           1.6V	    VPWR
+
+Begin Processing Timing Library for Power Calculation
+
+Ended Processing Timing Library for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1375.15MB/3212.38MB/1375.15MB)
+
+
+
+Begin Processing Power Net/Grid for Power Calculation
+
+Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1375.15MB/3212.38MB/1375.15MB)
+
+Begin Processing Timing Window Data for Power Calculation
+
+clk(25MHz) CK: assigning clock clk to net clk
+Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1375.15MB/3212.38MB/1375.15MB)
+
+Begin Processing User Attributes
+
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1375.15MB/3212.38MB/1375.15MB)
+
+Begin Processing Signal Activity
+
+
+Starting Activity Propagation
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT)
+
+Finished Activity Propagation
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT)
+
+Activity annotation summary:
+        Primary Inputs : 19/19 = 100%
+          Flop outputs : 199/199 = 100%
+  Memory/Macro outputs : 0/0 = 0%
+      Tristate outputs : 0/0 = 0%
+            Total Nets : 919/919 = 100%
+
+Ended Processing Signal Activity: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1375.15MB/3212.38MB/1375.15MB)
+
+Begin Power Computation
+
+      ----------------------------------------------------------
+      # of cell(s) missing both power/leakage table: 0
+      # of cell(s) missing power table: 1
+      # of cell(s) missing leakage table: 0
+      ----------------------------------------------------------
+CellName                                  Missing Table(s)
+sky130_fd_sc_hd__conb_1                   internal power, 
+
+
+
+Starting Calculating power
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT)
+ ... Calculating switching power
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 10%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 20%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 30%
+2026-Dec-18 14:12:09 (2026-Dec-18 07:12:09 GMT): 40%
+2026-Dec-18 14:12:10 (2026-Dec-18 07:12:10 GMT): 50%
+ ... Calculating internal and leakage power
+2026-Dec-18 14:12:10 (2026-Dec-18 07:12:10 GMT): 60%
+2026-Dec-18 14:12:10 (2026-Dec-18 07:12:10 GMT): 70%
+2026-Dec-18 14:12:10 (2026-Dec-18 07:12:10 GMT): 80%
+2026-Dec-18 14:12:10 (2026-Dec-18 07:12:10 GMT): 90%
+
+Finished Calculating power
+2026-Dec-18 14:12:10 (2026-Dec-18 07:12:10 GMT)
+      # of MSMV cell(s) missing power_level: 0
+Ended Power Computation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1375.15MB/3212.38MB/1375.15MB)
+
+Begin Processing User Attributes
+
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1375.15MB/3212.38MB/1375.15MB)
+
+Ended Power Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1375.15MB/3212.38MB/1375.15MB)
+
+Begin Boundary Leakage Calculation
+Ended Boundary Leakage Calculation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=1375.15MB/3212.38MB/1375.15MB)
+Begin Static Power Report Generation
+*
+
+
+
+Total Power
+-----------------------------------------------------------------------------------------
+Total Internal Power:        0.06292314 	   72.8928%
+Total Switching Power:       0.01849628 	   21.4269%
+Total Leakage Power:         0.00490338 	    5.6803%
+Total Power:                 0.08632280
+-----------------------------------------------------------------------------------------
+** INFO:  (VOLTUS_POWR-3465): There are 0 decaps and 0 fillers in the design
+
+Ended Static Power Report Generation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=1375.15MB/3212.38MB/1375.15MB)
+
+
+Output file is reports/power_vcd_ss.rpt
+@@file 10: report_power -view view_ff_rcbest  -out_file reports/power_vcd_ff.rpt
+env CDS_WORKAREA is set to /home/viethung_k67/Desktop/uart/hd_opt_c2/pnr_tt1x1_m5
+             0V	    VGND
+          1.95V	    VPWR
+Using Power View: view_ff_rcbest.
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 2 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: top_spi2apb_uart
+# Design Mode: 130nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=1791.86)
+*** Calculating scaling factor for lib_ff libraries using the default operating condition of each library.
+Total number of fetched objects 946
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 949,  100.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=1783.86 CPU=0:00:00.3 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1783.86 CPU=0:00:00.4 REAL=0:00:00.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1807.9M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1807.9M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=1748.97)
+Glitch Analysis: View view_ff_rcbest -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View view_ff_rcbest -- Total Number of Nets Analyzed = 946. 
+Total number of fetched objects 946
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 949,  3.4 percent of the nets selected for SI analysis
+End delay calculation. (MEM=1795.15 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1795.15 CPU=0:00:00.0 REAL=0:00:00.0)
+Load RC corner of view view_ff_rcbest
+
+Begin Power Analysis
+
+             0V	    VGND
+          1.95V	    VPWR
+
+Begin Processing Timing Library for Power Calculation
+
+Ended Processing Timing Library for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1365.37MB/3207.27MB/1375.15MB)
+
+
+
+Begin Processing Power Net/Grid for Power Calculation
+
+Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1365.37MB/3207.27MB/1375.15MB)
+
+Begin Processing Timing Window Data for Power Calculation
+
+clk(25MHz) CK: assigning clock clk to net clk
+Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1365.37MB/3207.27MB/1375.15MB)
+
+Begin Processing User Attributes
+
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1365.37MB/3207.27MB/1375.15MB)
+
+Begin Processing Signal Activity
+
+
+Starting Activity Propagation
+2026-Dec-18 14:12:11 (2026-Dec-18 07:12:11 GMT)
+
+Finished Activity Propagation
+2026-Dec-18 14:12:11 (2026-Dec-18 07:12:11 GMT)
+
+Activity annotation summary:
+        Primary Inputs : 19/19 = 100%
+          Flop outputs : 199/199 = 100%
+  Memory/Macro outputs : 0/0 = 0%
+      Tristate outputs : 0/0 = 0%
+            Total Nets : 919/919 = 100%
+
+Ended Processing Signal Activity: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1365.37MB/3207.27MB/1375.15MB)
+
+Begin Power Computation
+
+      ----------------------------------------------------------
+      # of cell(s) missing both power/leakage table: 0
+      # of cell(s) missing power table: 1
+      # of cell(s) missing leakage table: 0
+      ----------------------------------------------------------
+CellName                                  Missing Table(s)
+sky130_fd_sc_hd__conb_1                   internal power, 
+
+
+
+Starting Calculating power
+2026-Dec-18 14:12:11 (2026-Dec-18 07:12:11 GMT)
+ ... Calculating switching power
+2026-Dec-18 14:12:11 (2026-Dec-18 07:12:11 GMT): 10%
+2026-Dec-18 14:12:11 (2026-Dec-18 07:12:11 GMT): 20%
+2026-Dec-18 14:12:11 (2026-Dec-18 07:12:11 GMT): 30%
+2026-Dec-18 14:12:11 (2026-Dec-18 07:12:11 GMT): 40%
+2026-Dec-18 14:12:11 (2026-Dec-18 07:12:11 GMT): 50%
+ ... Calculating internal and leakage power
+2026-Dec-18 14:12:11 (2026-Dec-18 07:12:11 GMT): 60%
+2026-Dec-18 14:12:11 (2026-Dec-18 07:12:11 GMT): 70%
+2026-Dec-18 14:12:11 (2026-Dec-18 07:12:11 GMT): 80%
+2026-Dec-18 14:12:11 (2026-Dec-18 07:12:11 GMT): 90%
+
+Finished Calculating power
+2026-Dec-18 14:12:11 (2026-Dec-18 07:12:11 GMT)
+      # of MSMV cell(s) missing power_level: 0
+Ended Power Computation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1366.18MB/3215.27MB/1375.15MB)
+
+Begin Processing User Attributes
+
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1366.18MB/3215.27MB/1375.15MB)
+
+Ended Power Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1366.18MB/3215.27MB/1375.15MB)
+
+Begin Boundary Leakage Calculation
+Ended Boundary Leakage Calculation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=1366.18MB/3215.27MB/1375.15MB)
+Begin Static Power Report Generation
+*
+
+
+
+Total Power
+-----------------------------------------------------------------------------------------
+Total Internal Power:        0.09716455 	   77.2223%
+Total Switching Power:       0.02865363 	   22.7727%
+Total Leakage Power:         0.00000635 	    0.0050%
+Total Power:                 0.12582452
+-----------------------------------------------------------------------------------------
+** INFO:  (VOLTUS_POWR-3465): There are 0 decaps and 0 fillers in the design
+
+Ended Static Power Report Generation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=1366.18MB/3215.27MB/1375.15MB)
+
+
+Output file is reports/power_vcd_ff.rpt
+@file 11: exit
+
+*** Memory Usage v#1 (Current mem = 1720.430M, initial mem = 487.113M) ***
+*** Message Summary: 391 warning(s), 108441 error(s)
+
+--- Ending "Innovus" (totcpu=0:00:39.0, real=0:00:45.0, mem=1720.4M) ---

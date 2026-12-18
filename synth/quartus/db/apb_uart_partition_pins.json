@@ -1,0 +1,245 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "pslverr",
+					"strict" : false
+				},
+				{
+					"name" : "prdata[0]",
+					"strict" : false
+				},
+				{
+					"name" : "prdata[1]",
+					"strict" : false
+				},
+				{
+					"name" : "prdata[2]",
+					"strict" : false
+				},
+				{
+					"name" : "prdata[3]",
+					"strict" : false
+				},
+				{
+					"name" : "prdata[4]",
+					"strict" : false
+				},
+				{
+					"name" : "prdata[5]",
+					"strict" : false
+				},
+				{
+					"name" : "prdata[6]",
+					"strict" : false
+				},
+				{
+					"name" : "prdata[7]",
+					"strict" : false
+				},
+				{
+					"name" : "prdata[8]",
+					"strict" : false
+				},
+				{
+					"name" : "prdata[9]",
+					"strict" : false
+				},
+				{
+					"name" : "prdata[10]",
+					"strict" : false
+				},
+				{
+					"name" : "prdata[11]",
+					"strict" : false
+				},
+				{
+					"name" : "prdata[12]",
+					"strict" : false
+				},
+				{
+					"name" : "prdata[13]",
+					"strict" : false
+				},
+				{
+					"name" : "prdata[14]",
+					"strict" : false
+				},
+				{
+					"name" : "prdata[15]",
+					"strict" : false
+				},
+				{
+					"name" : "tx",
+					"strict" : false
+				},
+				{
+					"name" : "rts_n",
+					"strict" : false
+				},
+				{
+					"name" : "irq",
+					"strict" : false
+				},
+				{
+					"name" : "pwrite",
+					"strict" : false
+				},
+				{
+					"name" : "psel",
+					"strict" : false
+				},
+				{
+					"name" : "penable",
+					"strict" : false
+				},
+				{
+					"name" : "paddr[2]",
+					"strict" : false
+				},
+				{
+					"name" : "paddr[5]",
+					"strict" : false
+				},
+				{
+					"name" : "paddr[6]",
+					"strict" : false
+				},
+				{
+					"name" : "paddr[7]",
+					"strict" : false
+				},
+				{
+					"name" : "paddr[8]",
+					"strict" : false
+				},
+				{
+					"name" : "paddr[9]",
+					"strict" : false
+				},
+				{
+					"name" : "paddr[10]",
+					"strict" : false
+				},
+				{
+					"name" : "paddr[11]",
+					"strict" : false
+				},
+				{
+					"name" : "paddr[0]",
+					"strict" : false
+				},
+				{
+					"name" : "paddr[1]",
+					"strict" : false
+				},
+				{
+					"name" : "paddr[4]",
+					"strict" : false
+				},
+				{
+					"name" : "paddr[3]",
+					"strict" : false
+				},
+				{
+					"name" : "pstrb[1]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[8]",
+					"strict" : false
+				},
+				{
+					"name" : "pstrb[0]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[0]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[11]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[9]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[1]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[2]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[10]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[6]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[3]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[4]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[5]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[7]",
+					"strict" : false
+				},
+				{
+					"name" : "pstrb[2]",
+					"strict" : false
+				},
+				{
+					"name" : "pstrb[3]",
+					"strict" : false
+				},
+				{
+					"name" : "presetn",
+					"strict" : false
+				},
+				{
+					"name" : "pclk",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[12]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[13]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[14]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[15]",
+					"strict" : false
+				},
+				{
+					"name" : "rx",
+					"strict" : false
+				},
+				{
+					"name" : "cts_n",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
