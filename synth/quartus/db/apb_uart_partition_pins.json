@@ -84,7 +84,15 @@
 					"strict" : false
 				},
 				{
-					"name" : "pwrite",
+					"name" : "tx_done",
+					"strict" : false
+				},
+				{
+					"name" : "rx_done",
+					"strict" : false
+				},
+				{
+					"name" : "parity_err",
 					"strict" : false
 				},
 				{
@@ -96,7 +104,23 @@
 					"strict" : false
 				},
 				{
+					"name" : "paddr[0]",
+					"strict" : false
+				},
+				{
+					"name" : "paddr[1]",
+					"strict" : false
+				},
+				{
 					"name" : "paddr[2]",
+					"strict" : false
+				},
+				{
+					"name" : "paddr[4]",
+					"strict" : false
+				},
+				{
+					"name" : "paddr[3]",
 					"strict" : false
 				},
 				{
@@ -128,27 +152,7 @@
 					"strict" : false
 				},
 				{
-					"name" : "paddr[0]",
-					"strict" : false
-				},
-				{
-					"name" : "paddr[1]",
-					"strict" : false
-				},
-				{
-					"name" : "paddr[4]",
-					"strict" : false
-				},
-				{
-					"name" : "paddr[3]",
-					"strict" : false
-				},
-				{
-					"name" : "pstrb[1]",
-					"strict" : false
-				},
-				{
-					"name" : "pwdata[8]",
+					"name" : "pwrite",
 					"strict" : false
 				},
 				{
@@ -156,7 +160,27 @@
 					"strict" : false
 				},
 				{
+					"name" : "pstrb[1]",
+					"strict" : false
+				},
+				{
 					"name" : "pwdata[0]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[9]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[6]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[4]",
+					"strict" : false
+				},
+				{
+					"name" : "pwdata[10]",
 					"strict" : false
 				},
 				{
@@ -164,7 +188,7 @@
 					"strict" : false
 				},
 				{
-					"name" : "pwdata[9]",
+					"name" : "pwdata[5]",
 					"strict" : false
 				},
 				{
@@ -176,35 +200,15 @@
 					"strict" : false
 				},
 				{
-					"name" : "pwdata[10]",
-					"strict" : false
-				},
-				{
-					"name" : "pwdata[6]",
-					"strict" : false
-				},
-				{
 					"name" : "pwdata[3]",
 					"strict" : false
 				},
 				{
-					"name" : "pwdata[4]",
-					"strict" : false
-				},
-				{
-					"name" : "pwdata[5]",
+					"name" : "pwdata[8]",
 					"strict" : false
 				},
 				{
 					"name" : "pwdata[7]",
-					"strict" : false
-				},
-				{
-					"name" : "pstrb[2]",
-					"strict" : false
-				},
-				{
-					"name" : "pstrb[3]",
 					"strict" : false
 				},
 				{

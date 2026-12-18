@@ -1,5 +1,5 @@
 Analysis & Synthesis report for apb_uart
-Sat Nov 14 19:37:32 2026
+Fri Dec 18 22:08:23 2026
 Quartus Prime Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
 
 
@@ -48,16 +48,16 @@ on the Quartus Prime software download page.
 +--------------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                         ;
 +------------------------------------+-------------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Sat Nov 14 19:37:32 2026           ;
+; Analysis & Synthesis Status        ; Successful - Fri Dec 18 22:08:23 2026           ;
 ; Quartus Prime Version              ; 25.1std.0 Build 1129 10/21/2025 SC Lite Edition ;
 ; Revision Name                      ; apb_uart                                        ;
 ; Top-level Entity Name              ; apb_uart                                        ;
 ; Family                             ; Cyclone IV E                                    ;
-; Total logic elements               ; 346                                             ;
-;     Total combinational functions  ; 333                                             ;
-;     Dedicated logic registers      ; 121                                             ;
-; Total registers                    ; 121                                             ;
-; Total pins                         ; 92                                              ;
+; Total logic elements               ; 354                                             ;
+;     Total combinational functions  ; 340                                             ;
+;     Dedicated logic registers      ; 116                                             ;
+; Total registers                    ; 116                                             ;
+; Total pins                         ; 95                                              ;
 ; Total virtual pins                 ; 0                                               ;
 ; Total memory bits                  ; 0                                               ;
 ; Embedded Multiplier 9-bit elements ; 0                                               ;
@@ -184,30 +184,30 @@ on the Quartus Prime software download page.
 +---------------------------------------------+---------------+
 ; Resource                                    ; Usage         ;
 +---------------------------------------------+---------------+
-; Estimated Total logic elements              ; 346           ;
+; Estimated Total logic elements              ; 354           ;
 ;                                             ;               ;
-; Total combinational functions               ; 333           ;
+; Total combinational functions               ; 340           ;
 ; Logic element usage by number of LUT inputs ;               ;
-;     -- 4 input functions                    ; 184           ;
-;     -- 3 input functions                    ; 83            ;
-;     -- <=2 input functions                  ; 66            ;
+;     -- 4 input functions                    ; 186           ;
+;     -- 3 input functions                    ; 79            ;
+;     -- <=2 input functions                  ; 75            ;
 ;                                             ;               ;
 ; Logic elements by mode                      ;               ;
-;     -- normal mode                          ; 285           ;
-;     -- arithmetic mode                      ; 48            ;
+;     -- normal mode                          ; 288           ;
+;     -- arithmetic mode                      ; 52            ;
 ;                                             ;               ;
-; Total registers                             ; 121           ;
-;     -- Dedicated logic registers            ; 121           ;
+; Total registers                             ; 116           ;
+;     -- Dedicated logic registers            ; 116           ;
 ;     -- I/O registers                        ; 0             ;
 ;                                             ;               ;
-; I/O pins                                    ; 92            ;
+; I/O pins                                    ; 95            ;
 ;                                             ;               ;
 ; Embedded Multiplier 9-bit elements          ; 0             ;
 ;                                             ;               ;
 ; Maximum fan-out node                        ; presetn~input ;
-; Maximum fan-out                             ; 122           ;
-; Total fan-out                               ; 1685          ;
-; Average fan-out                             ; 2.64          ;
+; Maximum fan-out                             ; 117           ;
+; Total fan-out                               ; 1681          ;
+; Average fan-out                             ; 2.60          ;
 +---------------------------------------------+---------------+
 
 
@@ -216,10 +216,10 @@ on the Quartus Prime software download page.
 +----------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+--------------------------------+---------------+--------------+
 ; Compilation Hierarchy Node ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name            ; Entity Name   ; Library Name ;
 +----------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+--------------------------------+---------------+--------------+
-; |apb_uart                  ; 333 (115)           ; 121 (37)                  ; 0           ; 0            ; 0       ; 0         ; 92   ; 0            ; |apb_uart                      ; apb_uart      ; work         ;
-;    |baud_rate_gen:u_baud|  ; 55 (55)             ; 18 (18)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |apb_uart|baud_rate_gen:u_baud ; baud_rate_gen ; work         ;
-;    |uart_rx:u_rx|          ; 94 (94)             ; 39 (39)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |apb_uart|uart_rx:u_rx         ; uart_rx       ; work         ;
-;    |uart_tx:u_tx|          ; 69 (69)             ; 27 (27)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |apb_uart|uart_tx:u_tx         ; uart_tx       ; work         ;
+; |apb_uart                  ; 340 (116)           ; 116 (37)                  ; 0           ; 0            ; 0       ; 0         ; 95   ; 0            ; |apb_uart                      ; apb_uart      ; work         ;
+;    |baud_rate_gen:u_baud|  ; 59 (59)             ; 19 (19)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |apb_uart|baud_rate_gen:u_baud ; baud_rate_gen ; work         ;
+;    |uart_rx:u_rx|          ; 104 (104)           ; 41 (41)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |apb_uart|uart_rx:u_rx         ; uart_rx       ; work         ;
+;    |uart_tx:u_tx|          ; 61 (61)             ; 19 (19)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |apb_uart|uart_tx:u_tx         ; uart_tx       ; work         ;
 +----------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+--------------------------------+---------------+--------------+
 Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
 
@@ -275,12 +275,12 @@ Encoding Type:  One-Hot
 +----------------------------------------------+-------+
 ; Statistic                                    ; Value ;
 +----------------------------------------------+-------+
-; Total registers                              ; 121   ;
-; Number of registers using Synchronous Clear  ; 36    ;
+; Total registers                              ; 116   ;
+; Number of registers using Synchronous Clear  ; 37    ;
 ; Number of registers using Synchronous Load   ; 0     ;
-; Number of registers using Asynchronous Clear ; 121   ;
+; Number of registers using Asynchronous Clear ; 116   ;
 ; Number of registers using Asynchronous Load  ; 0     ;
-; Number of registers using Clock Enable       ; 64    ;
+; Number of registers using Clock Enable       ; 56    ;
 ; Number of registers using Preset             ; 0     ;
 +----------------------------------------------+-------+
 
@@ -290,18 +290,20 @@ Encoding Type:  One-Hot
 +-----------------------------------------+---------+
 ; Inverted Register                       ; Fan out ;
 +-----------------------------------------+---------+
-; uart_tx:u_tx|tx_done                    ; 4       ;
 ; baud_div_int[0]                         ; 4       ;
 ; baud_div_int[2]                         ; 4       ;
 ; baud_div_int[3]                         ; 4       ;
+; uart_tx:u_tx|tx_done                    ; 5       ;
 ; baud_div_frac[0]                        ; 2       ;
 ; baud_div_frac[3]                        ; 2       ;
-; uart_tx:u_tx|tx                         ; 1       ;
-; uart_rx:u_rx|rx_sync                    ; 15      ;
+; uart_tx:u_tx|tx                         ; 2       ;
+; uart_rx:u_rx|rst_hold                   ; 1       ;
+; uart_rx:u_rx|rx_sync                    ; 16      ;
 ; uart_tx:u_tx|cts_sync                   ; 3       ;
+; uart_rx:u_rx|rx_idle_seen               ; 2       ;
 ; uart_rx:u_rx|rx_meta                    ; 1       ;
 ; uart_tx:u_tx|cts_meta                   ; 1       ;
-; Total number of inverted registers = 11 ;         ;
+; Total number of inverted registers = 13 ;         ;
 +-----------------------------------------+---------+
 
 
@@ -312,21 +314,20 @@ Encoding Type:  One-Hot
 +--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------+
 ; 3:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; Yes        ; |apb_uart|soft_rst_cnt[1]             ;
 ; 3:1                ; 9 bits    ; 18 LEs        ; 9 LEs                ; 9 LEs                  ; Yes        ; |apb_uart|baud_div_int[11]            ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; Yes        ; |apb_uart|tx_data[0]                  ;
-; 3:1                ; 7 bits    ; 14 LEs        ; 7 LEs                ; 7 LEs                  ; Yes        ; |apb_uart|cfg_data_bits[0]            ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; Yes        ; |apb_uart|tx_data[3]                  ;
+; 3:1                ; 7 bits    ; 14 LEs        ; 7 LEs                ; 7 LEs                  ; Yes        ; |apb_uart|cfg_rx_dis                  ;
 ; 3:1                ; 3 bits    ; 6 LEs         ; 3 LEs                ; 3 LEs                  ; Yes        ; |apb_uart|ier_tx_done                 ;
-; 3:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; Yes        ; |apb_uart|baud_div_frac[1]            ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; Yes        ; |apb_uart|uart_tx:u_tx|shift_reg[5]   ;
-; 3:1                ; 5 bits    ; 10 LEs        ; 5 LEs                ; 5 LEs                  ; Yes        ; |apb_uart|baud_rate_gen:u_baud|acc[3] ;
-; 3:1                ; 12 bits   ; 24 LEs        ; 12 LEs               ; 12 LEs                 ; Yes        ; |apb_uart|baud_rate_gen:u_baud|cnt[3] ;
-; 6:1                ; 3 bits    ; 12 LEs        ; 3 LEs                ; 9 LEs                  ; Yes        ; |apb_uart|uart_rx:u_rx|bit_idx[0]     ;
-; 6:1                ; 7 bits    ; 28 LEs        ; 7 LEs                ; 21 LEs                 ; Yes        ; |apb_uart|uart_rx:u_rx|rx_data[7]     ;
+; 3:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; Yes        ; |apb_uart|baud_div_frac[2]            ;
+; 3:1                ; 5 bits    ; 10 LEs        ; 5 LEs                ; 5 LEs                  ; Yes        ; |apb_uart|baud_rate_gen:u_baud|acc[4] ;
+; 3:1                ; 13 bits   ; 26 LEs        ; 13 LEs               ; 13 LEs                 ; Yes        ; |apb_uart|baud_rate_gen:u_baud|cnt[9] ;
+; 6:1                ; 3 bits    ; 12 LEs        ; 3 LEs                ; 9 LEs                  ; Yes        ; |apb_uart|uart_rx:u_rx|bit_idx[2]     ;
+; 6:1                ; 7 bits    ; 28 LEs        ; 7 LEs                ; 21 LEs                 ; Yes        ; |apb_uart|uart_rx:u_rx|rx_data[2]     ;
 ; 4:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; Yes        ; |apb_uart|uart_rx:u_rx|parity_err     ;
-; 8:1                ; 3 bits    ; 15 LEs        ; 3 LEs                ; 12 LEs                 ; Yes        ; |apb_uart|uart_tx:u_tx|bit_idx[0]     ;
-; 8:1                ; 4 bits    ; 20 LEs        ; 4 LEs                ; 16 LEs                 ; Yes        ; |apb_uart|uart_tx:u_tx|tick_cnt[1]    ;
-; 15:1               ; 4 bits    ; 40 LEs        ; 4 LEs                ; 36 LEs                 ; Yes        ; |apb_uart|uart_rx:u_rx|tick_cnt[0]    ;
+; 8:1                ; 3 bits    ; 15 LEs        ; 3 LEs                ; 12 LEs                 ; Yes        ; |apb_uart|uart_tx:u_tx|bit_idx[2]     ;
+; 8:1                ; 4 bits    ; 20 LEs        ; 4 LEs                ; 16 LEs                 ; Yes        ; |apb_uart|uart_tx:u_tx|tick_cnt[0]    ;
+; 15:1               ; 4 bits    ; 40 LEs        ; 8 LEs                ; 32 LEs                 ; Yes        ; |apb_uart|uart_rx:u_rx|tick_cnt[3]    ;
 ; 3:1                ; 3 bits    ; 6 LEs         ; 3 LEs                ; 3 LEs                  ; Yes        ; |apb_uart|baud_div_int[2]             ;
-; 3:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; Yes        ; |apb_uart|baud_div_frac[0]            ;
+; 3:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; Yes        ; |apb_uart|baud_div_frac[3]            ;
 ; 4:1                ; 8 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; No         ; |apb_uart|prdata_comb                 ;
 ; 8:1                ; 4 bits    ; 20 LEs        ; 16 LEs               ; 4 LEs                  ; No         ; |apb_uart|prdata_comb                 ;
 ; 9:1                ; 3 bits    ; 18 LEs        ; 15 LEs               ; 3 LEs                  ; No         ; |apb_uart|prdata_comb                 ;
@@ -340,25 +341,25 @@ Encoding Type:  One-Hot
 +-----------------------+-----------------------------+
 ; Type                  ; Count                       ;
 +-----------------------+-----------------------------+
-; boundary_port         ; 92                          ;
-; cycloneiii_ff         ; 121                         ;
-;     CLR               ; 28                          ;
-;     CLR SCLR          ; 29                          ;
-;     ENA CLR           ; 57                          ;
+; boundary_port         ; 95                          ;
+; cycloneiii_ff         ; 116                         ;
+;     CLR               ; 30                          ;
+;     CLR SCLR          ; 30                          ;
+;     ENA CLR           ; 49                          ;
 ;     ENA CLR SCLR      ; 7                           ;
-; cycloneiii_lcell_comb ; 336                         ;
-;     arith             ; 48                          ;
-;         2 data inputs ; 32                          ;
-;         3 data inputs ; 16                          ;
-;     normal            ; 288                         ;
-;         0 data inputs ; 3                           ;
+; cycloneiii_lcell_comb ; 344                         ;
+;     arith             ; 52                          ;
+;         2 data inputs ; 35                          ;
+;         3 data inputs ; 17                          ;
+;     normal            ; 292                         ;
+;         0 data inputs ; 4                           ;
 ;         1 data inputs ; 6                           ;
-;         2 data inputs ; 28                          ;
-;         3 data inputs ; 67                          ;
-;         4 data inputs ; 184                         ;
+;         2 data inputs ; 34                          ;
+;         3 data inputs ; 62                          ;
+;         4 data inputs ; 186                         ;
 ;                       ;                             ;
-; Max LUT depth         ; 11.00                       ;
-; Average LUT depth     ; 4.63                        ;
+; Max LUT depth         ; 10.00                       ;
+; Average LUT depth     ; 4.64                        ;
 +-----------------------+-----------------------------+
 
 
@@ -367,7 +368,7 @@ Encoding Type:  One-Hot
 +----------------+--------------+
 ; Partition Name ; Elapsed Time ;
 +----------------+--------------+
-; Top            ; 00:00:00     ;
+; Top            ; 00:00:01     ;
 +----------------+--------------+
 
 
@@ -391,8 +392,8 @@ Info: Running Quartus Prime Analysis & Synthesis
     Info: Altera and sold by Altera or its authorized distributors.  Please
     Info: refer to the Altera Software License Subscription Agreements 
     Info: on the Quartus Prime software download page.
-    Info: Processing started: Sat Nov 14 19:37:26 2026
-Info: Command: quartus_map --source=../../rtl/baud_rate_gen.v --source=../../rtl/uart_tx.v --source=../../rtl/uart_rx.v --source=../../rtl/apb_uart.v --family="Cyclone IV E" apb_uart
+    Info: Processing started: Fri Dec 18 22:08:15 2026
+Info: Command: quartus_map apb_uart
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 16 of the 16 processors detected
 Info (12021): Found 1 design units, including 1 entities, in source file /home/kien/Documents/uart/UART/rtl/baud_rate_gen.v
@@ -431,7 +432,9 @@ Info (286030): Timing-Driven Synthesis is running
 Info (17049): 6 registers lost all their fanouts during netlist optimizations.
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
-Warning (21074): Design contains 16 input pin(s) that do not drive logic
+Warning (21074): Design contains 18 input pin(s) that do not drive logic
+    Warning (15610): No output dependent on input pin "pstrb[2]" File: /home/kien/Documents/uart/UART/rtl/apb_uart.v Line: 10
+    Warning (15610): No output dependent on input pin "pstrb[3]" File: /home/kien/Documents/uart/UART/rtl/apb_uart.v Line: 10
     Warning (15610): No output dependent on input pin "pwdata[16]" File: /home/kien/Documents/uart/UART/rtl/apb_uart.v Line: 11
     Warning (15610): No output dependent on input pin "pwdata[17]" File: /home/kien/Documents/uart/UART/rtl/apb_uart.v Line: 11
     Warning (15610): No output dependent on input pin "pwdata[18]" File: /home/kien/Documents/uart/UART/rtl/apb_uart.v Line: 11
@@ -448,14 +451,14 @@ Warning (21074): Design contains 16 input pin(s) that do not drive logic
     Warning (15610): No output dependent on input pin "pwdata[29]" File: /home/kien/Documents/uart/UART/rtl/apb_uart.v Line: 11
     Warning (15610): No output dependent on input pin "pwdata[30]" File: /home/kien/Documents/uart/UART/rtl/apb_uart.v Line: 11
     Warning (15610): No output dependent on input pin "pwdata[31]" File: /home/kien/Documents/uart/UART/rtl/apb_uart.v Line: 11
-Info (21057): Implemented 446 device resources after synthesis - the final resource count might be different
+Info (21057): Implemented 457 device resources after synthesis - the final resource count might be different
     Info (21058): Implemented 55 input pins
-    Info (21059): Implemented 37 output pins
-    Info (21061): Implemented 354 logic cells
-Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 36 warnings
-    Info: Peak virtual memory: 470 megabytes
-    Info: Processing ended: Sat Nov 14 19:37:32 2026
-    Info: Elapsed time: 00:00:06
-    Info: Total CPU time (on all processors): 00:00:14
+    Info (21059): Implemented 40 output pins
+    Info (21061): Implemented 362 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 38 warnings
+    Info: Peak virtual memory: 499 megabytes
+    Info: Processing ended: Fri Dec 18 22:08:23 2026
+    Info: Elapsed time: 00:00:08
+    Info: Total CPU time (on all processors): 00:00:25
 
 

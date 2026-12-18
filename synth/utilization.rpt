@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
-| Date         : Sat Nov 14 19:35:46 2026
+| Date         : Fri Dec 18 22:09:10 2026
 | Host         : kien-Legion-Y7000P-IRX9 running 64-bit Ubuntu 24.04.5 LTS
 | Command      : report_utilization -file utilization.rpt
 | Design       : apb_uart
@@ -32,11 +32,11 @@ Table of Contents
 +-------------------------+------+-------+------------+-----------+-------+
 |        Site Type        | Used | Fixed | Prohibited | Available | Util% |
 +-------------------------+------+-------+------------+-----------+-------+
-| CLB LUTs*               |  219 |     0 |          0 |     87840 |  0.25 |
-|   LUT as Logic          |  219 |     0 |          0 |     87840 |  0.25 |
+| CLB LUTs*               |  225 |     0 |          0 |     87840 |  0.26 |
+|   LUT as Logic          |  225 |     0 |          0 |     87840 |  0.26 |
 |   LUT as Memory         |    0 |     0 |          0 |     57600 |  0.00 |
-| CLB Registers           |  114 |     0 |          0 |    175680 |  0.06 |
-|   Register as Flip Flop |  114 |     0 |          0 |    175680 |  0.06 |
+| CLB Registers           |  109 |     0 |          0 |    175680 |  0.06 |
+|   Register as Flip Flop |  109 |     0 |          0 |    175680 |  0.06 |
 |   Register as Latch     |    0 |     0 |          0 |    175680 |  0.00 |
 | CARRY8                  |    1 |     0 |          0 |     14640 | <0.01 |
 | F7 Muxes                |    0 |     0 |          0 |     58560 |  0.00 |
@@ -60,8 +60,8 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 | 0     |            _ |         Set |            - |
 | 0     |            _ |       Reset |            - |
 | 0     |          Yes |           - |            - |
-| 11    |          Yes |           - |          Set |
-| 103   |          Yes |           - |        Reset |
+| 13    |          Yes |           - |          Set |
+| 96    |          Yes |           - |        Reset |
 | 0     |          Yes |         Set |            - |
 | 0     |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
@@ -97,7 +97,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +------------+------+-------+------------+-----------+-------+
 |  Site Type | Used | Fixed | Prohibited | Available | Util% |
 +------------+------+-------+------------+-----------+-------+
-| Bonded IOB |   76 |     0 |          0 |       204 | 37.25 |
+| Bonded IOB |   77 |     0 |          0 |       204 | 37.75 |
 +------------+------+-------+------------+-----------+-------+
 
 
@@ -157,16 +157,16 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| LUT6     |  128 |                 CLB |
-| FDCE     |  103 |            Register |
-| LUT5     |   49 |                 CLB |
-| LUT3     |   49 |                 CLB |
-| INBUF    |   39 |                 I/O |
-| IBUFCTRL |   39 |              Others |
-| OBUF     |   37 |                 I/O |
-| LUT2     |   22 |                 CLB |
-| LUT4     |   19 |                 CLB |
-| FDPE     |   11 |            Register |
+| LUT6     |  121 |                 CLB |
+| FDCE     |   96 |            Register |
+| LUT5     |   55 |                 CLB |
+| LUT3     |   43 |                 CLB |
+| OBUF     |   40 |                 I/O |
+| INBUF    |   37 |                 I/O |
+| IBUFCTRL |   37 |              Others |
+| LUT4     |   32 |                 CLB |
+| LUT2     |   23 |                 CLB |
+| FDPE     |   13 |            Register |
 | LUT1     |    1 |                 CLB |
 | CARRY8   |    1 |                 CLB |
 | BUFGCE   |    1 |               Clock |

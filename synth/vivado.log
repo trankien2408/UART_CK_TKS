@@ -3,34 +3,40 @@
 # SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
 # IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
 # SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
-# Start of session at: Sat Nov 14 19:35:29 2026
-# Process ID         : 55230
+# Start of session at: Fri Dec 18 22:08:42 2026
+# Process ID         : 13275
 # Current directory  : /home/kien/Documents/uart/UART/synth
-# Command line       : vivado -mode batch -notrace -source synth_vivado.tcl
+# Command line       : vivado -mode batch -source synth_vivado.tcl
 # Log file           : /home/kien/Documents/uart/UART/synth/vivado.log
 # Journal file       : /home/kien/Documents/uart/UART/synth/vivado.jou
 # Running On         : kien-Legion-Y7000P-IRX9
 # Platform           : Ubuntu
 # Operating System   : Ubuntu 24.04.5 LTS
 # Processor Detail   : Intel(R) Core(TM) i7-14650HX
-# CPU Frequency      : 1002.018 MHz
+# CPU Frequency      : 1454.360 MHz
 # CPU Physical cores : 16
 # CPU Logical cores  : 24
 # Host memory        : 16524 MB
 # Swap memory        : 4294 MB
 # Total Virtual      : 20819 MB
-# Available Virtual  : 10622 MB
+# Available Virtual  : 11915 MB
 #-----------------------------------------------------------
-source synth_vivado.tcl -notrace
+source synth_vivado.tcl
+# set_param general.maxThreads 4
+# read_verilog /home/kien/Documents/uart/UART/rtl/baud_rate_gen.v
+# read_verilog /home/kien/Documents/uart/UART/rtl/uart_tx.v
+# read_verilog /home/kien/Documents/uart/UART/rtl/uart_rx.v
+# read_verilog /home/kien/Documents/uart/UART/rtl/apb_uart.v
+# synth_design -top apb_uart -part xczu4ev-fbvb900-2-e
 Command: synth_design -top apb_uart -part xczu4ev-fbvb900-2-e
 Starting synth_design
 Attempting to get a license for feature 'Synthesis' and/or device 'xczu4ev'
 INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu4ev'
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 55286
+INFO: [Synth 8-7075] Helper process launched with PID 13338
 ---------------------------------------------------------------------------------
-Starting Synthesize : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1737.773 ; gain = 319.859 ; free physical = 216 ; free virtual = 9632
+Starting Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1742.332 ; gain = 380.766 ; free physical = 187 ; free virtual = 10455
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'apb_uart' [/home/kien/Documents/uart/UART/rtl/apb_uart.v:3]
 INFO: [Synth 8-6157] synthesizing module 'baud_rate_gen' [/home/kien/Documents/uart/UART/rtl/baud_rate_gen.v:3]
@@ -41,6 +47,8 @@ INFO: [Synth 8-6157] synthesizing module 'uart_rx' [/home/kien/Documents/uart/UA
 INFO: [Synth 8-6155] done synthesizing module 'uart_rx' (0#1) [/home/kien/Documents/uart/UART/rtl/uart_rx.v:3]
 INFO: [Synth 8-6155] done synthesizing module 'apb_uart' (0#1) [/home/kien/Documents/uart/UART/rtl/apb_uart.v:3]
 WARNING: [Synth 8-3917] design apb_uart has port pready driven by constant 1
+WARNING: [Synth 8-7129] Port pstrb[3] in module apb_uart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pstrb[2] in module apb_uart is either unconnected or has no load
 WARNING: [Synth 8-7129] Port pwdata[31] in module apb_uart is either unconnected or has no load
 WARNING: [Synth 8-7129] Port pwdata[30] in module apb_uart is either unconnected or has no load
 WARNING: [Synth 8-7129] Port pwdata[29] in module apb_uart is either unconnected or has no load
@@ -58,10 +66,10 @@ WARNING: [Synth 8-7129] Port pwdata[18] in module apb_uart is either unconnected
 WARNING: [Synth 8-7129] Port pwdata[17] in module apb_uart is either unconnected or has no load
 WARNING: [Synth 8-7129] Port pwdata[16] in module apb_uart is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1815.742 ; gain = 397.828 ; free physical = 210 ; free virtual = 9562
+Finished Synthesize : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1819.301 ; gain = 457.734 ; free physical = 290 ; free virtual = 10452
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1833.555 ; gain = 415.641 ; free physical = 207 ; free virtual = 9559
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1837.113 ; gain = 475.547 ; free physical = 297 ; free virtual = 10459
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
@@ -70,7 +78,7 @@ Loading part: xczu4ev-fbvb900-2-e
 INFO: [Synth 8-6742] Reading net delay rules and data
 INFO: [Device 21-403] Loading part xczu4ev-fbvb900-2-e
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1850.465 ; gain = 432.551 ; free physical = 206 ; free virtual = 9558
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1854.023 ; gain = 492.457 ; free physical = 296 ; free virtual = 10458
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'uart_tx'
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'uart_rx'
@@ -100,7 +108,7 @@ INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'uart_rx'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1858.473 ; gain = 440.559 ; free physical = 164 ; free virtual = 9525
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1862.031 ; gain = 500.465 ; free physical = 215 ; free virtual = 10386
 ---------------------------------------------------------------------------------
 No constraint files found.
 ---------------------------------------------------------------------------------
@@ -108,8 +116,8 @@ Start RTL Component Statistics
 ---------------------------------------------------------------------------------
 Detailed RTL Component Info : 
 +---Adders : 
-	   3 Input   12 Bit       Adders := 1     
-	   2 Input   12 Bit       Adders := 1     
+	   3 Input   13 Bit       Adders := 1     
+	   2 Input   13 Bit       Adders := 1     
 	   2 Input    5 Bit       Adders := 1     
 	   2 Input    4 Bit       Adders := 2     
 	   2 Input    3 Bit       Adders := 2     
@@ -119,19 +127,21 @@ Detailed RTL Component Info :
 +---XORs : 
 	                8 Bit    Wide XORs := 1     
 +---Registers : 
-	               12 Bit    Registers := 2     
-	                8 Bit    Registers := 4     
+	               13 Bit    Registers := 1     
+	               12 Bit    Registers := 1     
+	                8 Bit    Registers := 3     
 	                5 Bit    Registers := 1     
 	                4 Bit    Registers := 3     
 	                3 Bit    Registers := 2     
 	                2 Bit    Registers := 2     
-	                1 Bit    Registers := 25    
+	                1 Bit    Registers := 27    
 +---Muxes : 
 	   2 Input   32 Bit        Muxes := 5     
-	   2 Input   12 Bit        Muxes := 6     
+	   2 Input   13 Bit        Muxes := 2     
+	   2 Input   12 Bit        Muxes := 4     
 	   5 Input   12 Bit        Muxes := 1     
 	   4 Input    8 Bit        Muxes := 2     
-	   2 Input    8 Bit        Muxes := 8     
+	   2 Input    8 Bit        Muxes := 7     
 	   7 Input    8 Bit        Muxes := 2     
 	   2 Input    5 Bit        Muxes := 1     
 	   2 Input    4 Bit        Muxes := 5     
@@ -139,10 +149,11 @@ Detailed RTL Component Info :
 	   3 Input    4 Bit        Muxes := 1     
 	   2 Input    3 Bit        Muxes := 2     
 	   7 Input    3 Bit        Muxes := 2     
-	  12 Input    3 Bit        Muxes := 2     
+	  11 Input    3 Bit        Muxes := 1     
+	  12 Input    3 Bit        Muxes := 1     
 	   2 Input    2 Bit        Muxes := 2     
-	   2 Input    1 Bit        Muxes := 81    
-	   7 Input    1 Bit        Muxes := 26    
+	   2 Input    1 Bit        Muxes := 85    
+	   7 Input    1 Bit        Muxes := 28    
 	   3 Input    1 Bit        Muxes := 2     
 	   5 Input    1 Bit        Muxes := 5     
 ---------------------------------------------------------------------------------
@@ -179,6 +190,8 @@ WARNING: [Synth 8-3917] design apb_uart has port prdata[19] driven by constant 0
 WARNING: [Synth 8-3917] design apb_uart has port prdata[18] driven by constant 0
 WARNING: [Synth 8-3917] design apb_uart has port prdata[17] driven by constant 0
 WARNING: [Synth 8-3917] design apb_uart has port prdata[16] driven by constant 0
+WARNING: [Synth 8-7129] Port pstrb[3] in module apb_uart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pstrb[2] in module apb_uart is either unconnected or has no load
 WARNING: [Synth 8-7129] Port pwdata[31] in module apb_uart is either unconnected or has no load
 WARNING: [Synth 8-7129] Port pwdata[30] in module apb_uart is either unconnected or has no load
 WARNING: [Synth 8-7129] Port pwdata[29] in module apb_uart is either unconnected or has no load
@@ -196,20 +209,20 @@ WARNING: [Synth 8-7129] Port pwdata[18] in module apb_uart is either unconnected
 WARNING: [Synth 8-7129] Port pwdata[17] in module apb_uart is either unconnected or has no load
 WARNING: [Synth 8-7129] Port pwdata[16] in module apb_uart is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2634.973 ; gain = 1217.059 ; free physical = 320 ; free virtual = 8755
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2636.531 ; gain = 1274.965 ; free physical = 257 ; free virtual = 9728
 ---------------------------------------------------------------------------------
 No constraint files found.
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2634.973 ; gain = 1217.059 ; free physical = 319 ; free virtual = 8755
+Finished Timing Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2636.531 ; gain = 1274.965 ; free physical = 256 ; free virtual = 9727
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2634.973 ; gain = 1217.059 ; free physical = 318 ; free virtual = 8754
+Finished Technology Mapping : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2636.531 ; gain = 1274.965 ; free physical = 255 ; free virtual = 9727
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -227,37 +240,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2646.879 ; gain = 1228.965 ; free physical = 272 ; free virtual = 8708
+Finished IO Insertion : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 2647.438 ; gain = 1285.871 ; free physical = 226 ; free virtual = 9698
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2646.879 ; gain = 1228.965 ; free physical = 272 ; free virtual = 8708
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 2647.438 ; gain = 1285.871 ; free physical = 226 ; free virtual = 9698
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2646.879 ; gain = 1228.965 ; free physical = 272 ; free virtual = 8708
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 2647.438 ; gain = 1285.871 ; free physical = 227 ; free virtual = 9699
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2646.879 ; gain = 1228.965 ; free physical = 272 ; free virtual = 8708
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 2647.438 ; gain = 1285.871 ; free physical = 226 ; free virtual = 9698
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2646.879 ; gain = 1228.965 ; free physical = 272 ; free virtual = 8708
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 2647.438 ; gain = 1285.871 ; free physical = 226 ; free virtual = 9698
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2646.879 ; gain = 1228.965 ; free physical = 272 ; free virtual = 8708
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 2647.438 ; gain = 1285.871 ; free physical = 226 ; free virtual = 9698
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -276,55 +289,58 @@ Report Cell Usage:
 |1     |BUFG   |     1|
 |2     |CARRY8 |     1|
 |3     |LUT1   |     1|
-|4     |LUT2   |    22|
-|5     |LUT3   |    49|
-|6     |LUT4   |    19|
-|7     |LUT5   |    49|
-|8     |LUT6   |   128|
-|9     |FDCE   |   103|
-|10    |FDPE   |    11|
-|11    |IBUF   |    39|
-|12    |OBUF   |    37|
+|4     |LUT2   |    23|
+|5     |LUT3   |    43|
+|6     |LUT4   |    32|
+|7     |LUT5   |    55|
+|8     |LUT6   |   121|
+|9     |FDCE   |    96|
+|10    |FDPE   |    13|
+|11    |IBUF   |    37|
+|12    |OBUF   |    40|
 +------+-------+------+
 
 Report Instance Areas: 
 +------+---------+--------------+------+
 |      |Instance |Module        |Cells |
 +------+---------+--------------+------+
-|1     |top      |              |   460|
-|2     |  u_baud |baud_rate_gen |    61|
-|3     |  u_rx   |uart_rx       |   141|
-|4     |  u_tx   |uart_tx       |   112|
+|1     |top      |              |   463|
+|2     |  u_baud |baud_rate_gen |    68|
+|3     |  u_rx   |uart_rx       |   153|
+|4     |  u_tx   |uart_tx       |    94|
 +------+---------+--------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2646.879 ; gain = 1228.965 ; free physical = 272 ; free virtual = 8708
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 2647.438 ; gain = 1285.871 ; free physical = 226 ; free virtual = 9698
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 0 critical warnings and 51 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2646.879 ; gain = 1228.965 ; free physical = 272 ; free virtual = 8708
-Synthesis Optimization Complete : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2646.887 ; gain = 1228.965 ; free physical = 272 ; free virtual = 8708
+Synthesis finished with 0 errors, 0 critical warnings and 55 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 2647.438 ; gain = 1285.871 ; free physical = 226 ; free virtual = 9698
+Synthesis Optimization Complete : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 2647.445 ; gain = 1285.871 ; free physical = 226 ; free virtual = 9698
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2670.723 ; gain = 0.000 ; free physical = 399 ; free virtual = 8838
-INFO: [Netlist 29-17] Analyzing 41 Unisim elements for replacement
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2670.281 ; gain = 0.000 ; free physical = 313 ; free virtual = 9792
+INFO: [Netlist 29-17] Analyzing 39 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2766.297 ; gain = 0.000 ; free physical = 307 ; free virtual = 8764
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2767.887 ; gain = 0.000 ; free physical = 265 ; free virtual = 9762
 INFO: [Project 1-111] Unisim Transformation Summary:
-  A total of 40 instances were transformed.
+  A total of 38 instances were transformed.
   BUFG => BUFGCE: 1 instance 
-  IBUF => IBUF (IBUFCTRL, INBUF): 39 instances
+  IBUF => IBUF (IBUFCTRL, INBUF): 37 instances
 
-Synth Design complete | Checksum: 53a5aa24
+Synth Design complete | Checksum: 3c4d4163
 INFO: [Common 17-83] Releasing license: Synthesis
-25 Infos, 51 Warnings, 0 Critical Warnings and 0 Errors encountered.
+25 Infos, 55 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:14 ; elapsed = 00:00:13 . Memory (MB): peak = 2766.297 ; gain = 1348.387 ; free physical = 307 ; free virtual = 8765
-INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2309.345; main = 2231.957; forked = 324.877
-INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3544.324; main = 2766.301; forked = 909.348
+synth_design: Time (s): cpu = 00:00:23 ; elapsed = 00:00:21 . Memory (MB): peak = 2767.887 ; gain = 1406.324 ; free physical = 264 ; free virtual = 9761
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2251.884; main = 2229.542; forked = 324.517
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3553.688; main = 2767.891; forked = 917.152
+# report_utilization -file utilization.rpt
+# report_timing_summary -file timing.rpt
 INFO: [Timing 38-35] Done setting XDC timing constraints.
 INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Temperature grade: E, Delay Type: min_max.
 INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 4 CPUs
-report_timing_summary: Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 4185.137 ; gain = 1418.840 ; free physical = 204 ; free virtual = 7613
+report_timing_summary: Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 4187.789 ; gain = 1419.902 ; free physical = 210 ; free virtual = 8772
+# report_drc -file drc.rpt
 Command: report_drc -file drc.rpt
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
@@ -332,5 +348,6 @@ INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/kien/Documents/tools/
 INFO: [DRC 23-27] Running DRC with 4 threads
 INFO: [Vivado_Tcl 2-168] The results of DRC are in file /home/kien/Documents/uart/UART/synth/drc.rpt.
 report_drc completed successfully
+# puts "=== SYNTHESIS COMPLETED SUCCESSFULLY ==="
 === SYNTHESIS COMPLETED SUCCESSFULLY ===
-INFO: [Common 17-206] Exiting Vivado at Sat Nov 14 19:36:04 2026...
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 18 22:09:37 2026...

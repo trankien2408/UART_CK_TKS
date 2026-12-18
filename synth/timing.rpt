@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 --------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version      : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
-| Date              : Sat Nov 14 19:36:02 2026
+| Date              : Fri Dec 18 22:09:35 2026
 | Host              : kien-Legion-Y7000P-IRX9 running 64-bit Ubuntu 24.04.5 LTS
 | Command           : report_timing_summary -file timing.rpt
 | Design            : apb_uart
@@ -50,12 +50,12 @@ check_timing report
 
 Table of Contents
 -----------------
-1. checking no_clock (114)
+1. checking no_clock (109)
 2. checking constant_clock (0)
 3. checking pulse_width_clock (0)
-4. checking unconstrained_internal_endpoints (309)
+4. checking unconstrained_internal_endpoints (290)
 5. checking no_input_delay (36)
-6. checking no_output_delay (20)
+6. checking no_output_delay (23)
 7. checking multiple_clock (0)
 8. checking generated_clocks (0)
 9. checking loops (0)
@@ -63,9 +63,9 @@ Table of Contents
 11. checking partial_output_delay (0)
 12. checking latch_loops (0)
 
-1. checking no_clock (114)
+1. checking no_clock (109)
 --------------------------
- There are 114 register/latch pins with no clock driven by root clock pin: pclk (HIGH)
+ There are 109 register/latch pins with no clock driven by root clock pin: pclk (HIGH)
 
 
 2. checking constant_clock (0)
@@ -78,9 +78,9 @@ Table of Contents
  There are 0 register/latch pins which need pulse_width check
 
 
-4. checking unconstrained_internal_endpoints (309)
+4. checking unconstrained_internal_endpoints (290)
 --------------------------------------------------
- There are 309 pins that are not constrained for maximum delay. (HIGH)
+ There are 290 pins that are not constrained for maximum delay. (HIGH)
 
  There are 0 pins that are not constrained for maximum delay due to constant clock.
 
@@ -92,9 +92,9 @@ Table of Contents
  There are 0 input ports with no input delay but user has a false path constraint.
 
 
-6. checking no_output_delay (20)
+6. checking no_output_delay (23)
 --------------------------------
- There are 20 ports with no output delay specified. (HIGH)
+ There are 23 ports with no output delay specified. (HIGH)
 
  There are 0 ports with no output delay but user has a false path constraint
 
